@@ -17,7 +17,7 @@ If you have questions regarding this documentation, please contact support@neuro
   1. [Available Tools and Datasets](2.1.Available-Tools-and-Datasets)
   2. [Access NeuroHub](2.2.Access-NeuroHub)
   3. [Creating a project](2.3.Creating-a-project)
-  4. [LORIS Data-Query-TooL(DQT)](2.4.LORIS-Data-Query-Tool-(DQT))
+  4. [LORIS Data Query TooL(DQT)](2.4.LORIS-Data-Query-Tool-(DQT))
   5. [Using Jupyter Notebooks in NeuroHub](2.5.Jupyter-Notebooks)
   6. [Messaging in NeuroHub](2.6.Messaging-in-NeuroHub)
   7. [Accessing datasets from the Canadian Open Neuroscience Platform (CONP)](2.7.Accessing-datasets-from-the-Canadian-Open-Neuroscience-Platform-(CONP))
