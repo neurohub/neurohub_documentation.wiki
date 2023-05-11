@@ -20,7 +20,8 @@ The same way you query UK Biobank data, you can now query CIVET OUTPUT whether y
 
 The CIVET OUTPUT is available under the following category:
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231821883-81136447-174d-452e-ae40-cbb676af5991.png)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/660a548d-06ac-4d18-87e4-6e33308c9527)
+</kbd>
 
 #### CIVET OUTPUT DQT PROCESS
 
