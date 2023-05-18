@@ -63,7 +63,7 @@ Once the query is complete, you can export the results in a CSV table or to CBRA
 
 * To view the CIVET OUTPUT file, please click on the subject link:
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231844763-0d196b33-bcb2-4917-b70a-1bc691402b3c.png)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/58e70294-3951-4d0f-b0b1-42d0128e164e)</kbd>
 
 * You can visualize directly the CIVET OUTPUT on the browser by changing the view and selecting _Surface viewer_:
 
