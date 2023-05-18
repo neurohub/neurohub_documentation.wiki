@@ -47,6 +47,10 @@ Click on _Run Query_ and select your preference as **Cross-sectional** or **Long
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231830398-95b2289e-c27d-4432-89da-a67a468486fe.png)</kbd>
 
+The results will show up as below:
+
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/9dba10a1-c743-4534-992e-2f21aeefada3)</kbd>
+
 * Export the Query
 
 Once the query is complete, you can export the results in a CSV table or to CBRAIN with the API (refer to [Example#3 Export Data to Neurohub](2.4.LORIS-Data-Query-Tool-(DQT)#example-3-export-data-to-neurohub))
