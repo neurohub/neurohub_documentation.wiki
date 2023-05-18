@@ -67,7 +67,7 @@ The civet outputs CBRAIN List of files will be created instantaneously:
 
 **NOTE**: The CBRAIN file list created will be automatically saved in your default private project. If preferred, you have the option to move it to any other of your project.
 
-* To view the CIVET OUTPUTS file, please click on the subject link:
+* To view the CIVET OUTPUTS file, please click on the id file link:
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/58e70294-3951-4d0f-b0b1-42d0128e164e)</kbd>
 
