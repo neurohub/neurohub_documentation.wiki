@@ -64,8 +64,6 @@ Please choose to export as **Civet outputs**.
 
 **NOTE**: The CBRAIN file list created will be automatically saved in your default private project. If preferred, you have the option to move it to any other of your project.
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231844246-24c4dd98-981a-4bc8-9aff-c7244df95012.png)</kbd>
-
 * To view the CIVET OUTPUTS file, please click on the subject link:
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/58e70294-3951-4d0f-b0b1-42d0128e164e)</kbd>
