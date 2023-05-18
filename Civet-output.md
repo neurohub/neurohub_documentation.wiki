@@ -53,7 +53,7 @@ The results will show up as below:
 
 * Export the Query
 
-Once the query is complete, you can export the results in a CSV table or to CBRAIN with the API (refer to [Example#3 Export Data to Neurohub](2.4.LORIS-Data-Query-Tool-(DQT)#example-3-export-data-to-neurohub)) and choose to export on _Civet outputs_
+Once the query is complete, you can download the results in a CSV table or export the results to CBRAIN with the API (refer to [Example#3 Export Data to Neurohub](2.4.LORIS-Data-Query-Tool-(DQT)#example-3-export-data-to-neurohub)) and choose to export as **Civet outputs**.
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/ba37789f-4804-4362-a927-04f7bf223ae4)</kbd>
 
