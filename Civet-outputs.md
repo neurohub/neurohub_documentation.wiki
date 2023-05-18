@@ -51,7 +51,7 @@ Click on _Run Query_ and select your preference as **Cross-sectional** or **Long
 
 The results will show up as below:
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/9dba10a1-c743-4534-992e-2f21aeefada3)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/5fb3d61a-0b23-4cec-ac91-c765b075a1bb)</kbd>
 
 * Export the Query
 
