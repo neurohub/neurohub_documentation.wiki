@@ -60,7 +60,7 @@ Please choose to export as **Civet outputs**.
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/ba37789f-4804-4362-a927-04f7bf223ae4)</kbd>
 
-The new civet outputs CBRAIN list of file will be created in CBRAIN in a few seconds:
+The civet outputs CBRAIN List of files will be created in CBRAIN instantaneously:
  
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/84156f77-cee7-43bf-91c0-386e5be72f3f)
 </kbd>
