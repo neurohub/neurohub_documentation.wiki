@@ -33,9 +33,9 @@ The CIVET OUTPUT is available under the following category:
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231826217-6a66aed7-9e40-4fa7-9b8e-0577f556b651.png)</kbd>
 
-* Click on _collection_filename_ and select the type(s) of CIVET OUTPUT you are interested in:
+* Click on _collection_filename_ and select** drvd1** and the instances of CIVET OUTPUT you are interested :
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231828386-92a0b7bc-039b-4ac5-84f7-9cfd6bc2cc69.png)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/8def29d9-017d-4dcc-874f-fcb577632d5b)</kbd>
 
 * Define filter(s) and add rule(s)
 
