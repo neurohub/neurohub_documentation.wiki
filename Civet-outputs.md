@@ -20,12 +20,12 @@ The same way you query UK Biobank data, you can now query CIVET OUTPUTs data.
 
 **Note**: currently, only `ses-2` files are available in the DQT from `drvd1`.
 
-The CIVET OUTPUT is available under the following category:
+The CIVET OUTPUTS is available under the following category:
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/660a548d-06ac-4d18-87e4-6e33308c9527)
 </kbd>
 
-#### CIVET OUTPUT DQT PROCESS
+#### CIVET OUTPUTS DQT PROCESS
 
 * Log in to the [LORIS DQT](https://ukbb.loris.ca/) and Create or Load an existing query
 
@@ -35,7 +35,7 @@ The CIVET OUTPUT is available under the following category:
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231826217-6a66aed7-9e40-4fa7-9b8e-0577f556b651.png)</kbd>
 
-* Click on _collection_filename_ and select **drvd1** and the instances from the file collection of CIVET OUTPUT you are interested :
+* Click on _collection_filename_ and select **drvd1** and the instances from the file collection of CIVET OUTPUTS you are interested :
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/8def29d9-017d-4dcc-874f-fcb577632d5b)</kbd>
 
@@ -65,11 +65,11 @@ Once the query is complete, you can download the results in a CSV table or expor
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231844246-24c4dd98-981a-4bc8-9aff-c7244df95012.png)</kbd>
 
-* To view the CIVET OUTPUT file, please click on the subject link:
+* To view the CIVET OUTPUTS file, please click on the subject link:
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/58e70294-3951-4d0f-b0b1-42d0128e164e)</kbd>
 
-* You can visualize directly the CIVET OUTPUT on the browser by changing the view and selecting _Surface viewer_:
+* You can visualize directly the CIVET OUTPUTS on the browser by changing the view and selecting _Surface viewer_:
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231847622-99960eb3-4d07-4652-9b4b-bd799b6a1da6.png)</kbd>
 
