@@ -55,7 +55,7 @@ The results will show up as below:
 
 Once the query is complete, you can export the results in a CSV table or to CBRAIN with the API (refer to [Example#3 Export Data to Neurohub](2.4.LORIS-Data-Query-Tool-(DQT)#example-3-export-data-to-neurohub))
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231837049-930c2b98-4b5c-4ab1-861a-801491032690.png)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/0ed02369-825e-4592-85ed-0c3df51fd0b7)</kbd>
 
 **NOTE**: The CBRAIN file list created will be automatically saved in your default private project. If preferred, you have the option to move it to any other of your project.
 
