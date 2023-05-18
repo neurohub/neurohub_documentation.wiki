@@ -33,7 +33,7 @@ The CIVET OUTPUT is available under the following category:
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231826217-6a66aed7-9e40-4fa7-9b8e-0577f556b651.png)</kbd>
 
-* Click on _collection_filename_ and select ** drvd1** and the instances from the file collection of CIVET OUTPUT you are interested :
+* Click on _collection_filename_ and select **drvd1** and the instances from the file collection of CIVET OUTPUT you are interested :
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/8def29d9-017d-4dcc-874f-fcb577632d5b)</kbd>
 
