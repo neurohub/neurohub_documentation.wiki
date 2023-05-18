@@ -15,8 +15,9 @@ From the project page, select the NeuroHub-UK-Biobank, and go to Files. Then you
 
 ### 2. Query CIVET outputs with [LORIS DQT](https://ukbb.loris.ca/)
 
-You can directly query CIVET output of your interest with the LORIS DQT.
-The same way you query UK Biobank data, you can now query CIVET OUTPUT data. Currently, only ses-2 files are available in the DQT from `drvd1`.
+You can directly query CIVET outputs with the LORIS DQT.
+The same way you query UK Biobank data, you can now query CIVET OUTPUTs data. 
+**Note**: Only ses-2 files are currently available in the DQT from `drvd1`.
 
 The CIVET OUTPUT is available under the following category:
 
