@@ -24,7 +24,7 @@ The CIVET outputs can be found under the following category with their filename 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/660a548d-06ac-4d18-87e4-6e33308c9527)
 </kbd>
 
-#### CIVET OUTPUTS DQT PROCESS
+#### CIVET outputs DQT process
 
 * Log in to the [LORIS DQT](https://ukbb.loris.ca/) and Create or Load an existing query
 
@@ -66,11 +66,11 @@ The CIVET outputs CBRAIN List of files will be created instantaneously:
 
 **NOTE**: The CBRAIN file list created will be automatically saved in your default private project. If preferred, you have the option to move it to any other of your project.
 
-* To view the CIVET OUTPUTS file, please click on the Id file link:
+* To view the CIVET outputs file, please click on the Id file link:
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/58e70294-3951-4d0f-b0b1-42d0128e164e)</kbd>
 
-* You can visualize directly the CIVET OUTPUTS on the browser by changing the view and selecting _Surface viewer_:
+* You can visualize directly the CIVET outputs on the browser by changing the view and selecting _Surface viewer_:
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231847622-99960eb3-4d07-4652-9b4b-bd799b6a1da6.png)</kbd>
 
