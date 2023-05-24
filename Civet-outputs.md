@@ -17,9 +17,9 @@ From the project page, select the NeuroHub-UK-Biobank, and go to Files. Then you
 
 Civet outputs are now available to query with the LORIS DQT and export to NeuroHub. 
 
-**Note**: currently, only `ses-2` session (drvd1) is available in the DQT to include derived data
+**Note**: currently, only `ses-2` session (drvd1) is available in the DQT to include derived data.
 
-The CIVET outputs are available under the following category with their filename as field (collection_filename).
+The CIVET outputs can be found under the following category with their filename as field (collection_filename).
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/660a548d-06ac-4d18-87e4-6e33308c9527)
 </kbd>
