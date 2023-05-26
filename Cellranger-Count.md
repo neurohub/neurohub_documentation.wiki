@@ -87,7 +87,5 @@ Note: 2 tasks are created as they are 2 FASTQ files in the FASTQ collection.
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/234685379-18d7257b-9dfc-4cf5-ad13-211607f53f26.png)</kbd>
 
-* Expand the outs file, as an example click on the web_summary_html and you will see the Cell Ranger counts results of your task
-
 
  
