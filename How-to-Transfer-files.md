@@ -1,5 +1,5 @@
 Depending on the size and preference, you will have 4 different ways to transfer files.
-Each workflow step is explained in detail in each section whether you want to [Upload](Upload-files) or [Download](Download-files) files.
+Each workflow step is explained in detail in each section whether you want to upload or download files.
 
 1. If you just have a few files, you can upload the files [one by one](Upload-files-one-by-one) using the web browser.
 1. If you have many files or file(s) greater than 500 Mb, it will be easier to upload them all at once using an SFTP server.
