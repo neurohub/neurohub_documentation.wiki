@@ -74,7 +74,7 @@ Once the task is running, you will get a notification advising the task is launc
 
 * Click on the Output files to view your results
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/234685323-7570b03b-cd16-48e2-be05-40f960dc0d82.png)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/03dcc1b1-de08-4ba4-99f9-859cf18b3be1)</kbd>
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/234685379-18d7257b-9dfc-4cf5-ad13-211607f53f26.png)</kbd>
 
