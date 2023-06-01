@@ -56,7 +56,7 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 2. Choose your project
 3. Set up your Task parameters (transcription path and FASTQS data and prefix)
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/da91489f-1694-4fdf-bf71-6b226c5f929b)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/f8ddb1a8-dff7-4b4c-ab45-f9c9dbf2344d)</kbd>
 
 4. Click Start cellranger-count
 
