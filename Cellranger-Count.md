@@ -68,8 +68,6 @@ Once the task is running, you will get a notification advising the task is launc
 
 * Once your task is completed (or failed), you will get a new notification
 
-<kbd>![task completed](https://github.com/neurohub/neurohub_documentation/assets/115739667/57e1bb8f-c3e5-4c60-8707-0c58c7fcaf95)</kbd>
-
 * Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
 
 <kbd>![task completed](https://github.com/neurohub/neurohub_documentation/assets/115739667/b3054726-9f06-4871-9568-baa7127b77a6)</kbd!>
