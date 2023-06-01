@@ -76,7 +76,15 @@ Once the task is running, you will get a notification advising the task is launc
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/03dcc1b1-de08-4ba4-99f9-859cf18b3be1)</kbd>
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/234685379-18d7257b-9dfc-4cf5-ad13-211607f53f26.png)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/6aa4460e-c75c-4981-854f-ebb4df362951)</kbd>
+
+* Expand the outs file, as an example click on the web_summary_html and you will see the Cell Ranger counts results of your task
+
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/21f9d214-3bb3-4285-b345-3169c7f1d11f)</kbd>
+
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/b38bd81a-eb2e-4693-bcaf-41b7b07b0fe4)</kbd>
+
+
 
 
  
