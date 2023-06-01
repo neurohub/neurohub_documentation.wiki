@@ -72,7 +72,7 @@ Once the task is running, you will get a notification advising the task is launc
 
 * Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
 
-<kbd>![input_output](https://github.com/neurohub/neurohub_documentation/assets/115739667/ee8f33f4-e9c3-4d9a-a143-75cff414a9a7)</kbd>
+<kbd>![task completed](https://github.com/neurohub/neurohub_documentation/assets/115739667/b3054726-9f06-4871-9568-baa7127b77a6)</kbd!>
 
 * Click on the Output files to view your results
 
