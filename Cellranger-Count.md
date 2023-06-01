@@ -38,7 +38,7 @@ There are four ways to Transfer data in and out of CBRAIN:
 
 For the purpose of this tutorial, the data have been downloaded directly from [10xgenomics](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/tutorial_ct) and available [here](https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_1k_v3/pbmc_1k_v3_fastqs.tar).
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/234977275-2860c0a1-7c7e-4f4e-b536-abc84978c49d.png)</kbd>
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/1db2b880-cbd8-48cd-84a2-bb7919aa60d8)</kbd>
 
 Note: In most cases, more than one file is needed to run your Cellranger project. 
 However, new collection creation will not be required if you only use one file. Simply select the file and launch the task as it is.
