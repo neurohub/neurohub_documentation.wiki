@@ -1,5 +1,9 @@
 The original set of 39,207 CIVET outputs of the UK Biobank was constructed for participants with **session 2** scans.
-We have just added 4,533 CIVET outputs for the participants with **session 3** scans.
+
+* We have added 4,533 CIVET outputs for the participants with **session 3** scans.
+
+* 43,732 CivetOutputs have been extended with the AAL and DKT atlases.
+That includes 39,199 outputs for session-2, and 4,533 outputs for session-3.
 
 The data are available to access, visualize and process through [CBRAIN](https://cbrain.ca/) but also with the [LORIS DQT](https://ukbb.loris.ca/).
 
