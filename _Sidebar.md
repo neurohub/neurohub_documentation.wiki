@@ -22,7 +22,7 @@
 
 #### 4. [Supplementary Information](4.0.Supplementary-Information)
 
-#### 5. [Direct Access to the UK Biobank Data](5.0.Direct-Access-to-the-UK-Biobank-data)
+#### 5. [[Direct Access to the UK Biobank Data]]
   1. [Available Data](5.1.Available-Data)  
   2. [Accessing Data](5.2.Accessing-Imaging-Data)
 
