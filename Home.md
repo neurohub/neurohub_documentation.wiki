@@ -31,7 +31,7 @@ If you have questions regarding this documentation, please contact support@neuro
 
 #### 4. [Supplementary Information](4.0.Supplementary-Information)
 
-#### 5. [[Direct Access to the UK Biobank Data]]
+#### 5. [Direct access to the UK Biobank data](5.0.Direct-access-to-the-UK-Biobank-data)
   1. [Available Data](5.1.Available-Data)  
   2. [Accessing Data](5.2.Accessing-Imaging-Data)
   3. [[UK Biobank Tabular Preprocessing tool]]
