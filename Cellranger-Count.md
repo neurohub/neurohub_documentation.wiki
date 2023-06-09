@@ -32,7 +32,7 @@ There are four ways to Transfer data in and out of CBRAIN:
 
 ## 3. Launch Cellranger count task
 
-* File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection.
+* File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection and follow the [FASTQ file naming convention](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/fastq-input).
 
 * Select your FASTQ Collection file(s).
 
