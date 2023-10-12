@@ -18,6 +18,12 @@ You will then have access to the 37732 fMRIPrep outputs:
 
 ### 2. Access the fMRI outputs in Beluga
 
-The dataset is available on Beluga to UK Biobank users at the following path:
+* The dataset is available on Beluga to UK Biobank users at the following path:
 
 > /project/6008063/neurohub/ukbb/derivatives/fmriprep
+
+* How to access the data files
+
+The imaging data is made available through a series of SquashFS files on the Beluga system of Compute Canada. These SquashFS files are filesystems, and need to be mounted via a Singularity container. 
+
+More information can be found [here](https://github.com/aces/sing-squashfs-support)
