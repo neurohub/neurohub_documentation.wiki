@@ -22,7 +22,7 @@ You will then have access to the 37732 fMRIPrep outputs:
 
 > /project/6008063/neurohub/ukbb/derivatives/fmriprep
 
-* How to access the data files
+#####* How to access the fMRI output data files
 
 The imaging data is made available through a series of SquashFS files on the Beluga system of Compute Canada. These SquashFS files are filesystems, and need to be mounted via a Singularity container. 
 
