@@ -11,11 +11,13 @@ Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the
 
 * Select the type of files: _fMRIPrep output_
 
+You will then have access to the 37732 fMRIPrep outputs:
+ 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/06c9b32d-0be1-4b56-942f-c33f4a361638)</kbd>
 
 
 ### 2. Access the fMRI outputs in Beluga
 
-The data is now available on beluga to UKBB users in 
+The dataset is available on Beluga to UK Biobank users at the following path:
 
 > /project/6008063/neurohub/ukbb/derivatives/fmriprep
