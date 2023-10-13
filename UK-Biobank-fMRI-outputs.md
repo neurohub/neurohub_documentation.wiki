@@ -9,7 +9,7 @@ Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/4793435b-e3b3-458f-891e-3356f28fb6cb)</kbd>
 
-* Select the type of files _fMRIPrep output_
+* Select the file type _fMRIPrep output_
 
 37732 fMRIPrep outputs will be displayed:
  
