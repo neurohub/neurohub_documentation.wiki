@@ -17,7 +17,7 @@ Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**Tips**:
 
-If you are interested in extracting only specific files from the outputs, consider running [SimpleFileExtractor](https://github.com/aces/cbrain/wiki/SimpleFileExtractor) in CBRAIN. for example, if you are looking into 20 fMRI Ouputs and you need thickness and surface files then you can select those 20 Outputs and launch the [SimpleFileExtractor](https://github.com/aces/cbrain/wiki/SimpleFileExtractor).
+If you are interested in extracting only specific files from the fMRI outputs, consider running [SimpleFileExtractor](https://github.com/aces/cbrain/wiki/SimpleFileExtractor) in CBRAIN. Let's say you are looking into 20 fMRI Ouputs but only need thickness and surface files, then you can select those 20 Outputs and launch the [SimpleFileExtractor](https://github.com/aces/cbrain/wiki/SimpleFileExtractor).
 
 ### 2. Access the fMRI outputs in Beluga
 
