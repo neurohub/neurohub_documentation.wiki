@@ -5,7 +5,7 @@ Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the
 
 ### 1. Access the fMRI outputs in [CBRAIN](https://cbrain.ca/)
 
-* Go to the project tab and search for **NH-UKBB-FMRIPrep**
+* Go to the project tab and search for **NH-UKBB-FMRIPrep** project.
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/8532c980-f8bc-4127-b563-3c8679c2d7d5)</kbd>
 
