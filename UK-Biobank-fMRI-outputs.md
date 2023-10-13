@@ -30,3 +30,9 @@ The dataset is available on Beluga to UK Biobank users at the following path:
 As explained in [section 5.2](5.2.Accessing-Imaging-Data), the imaging data is made available through a series of SquashFS files on the Beluga system of Compute Canada. These SquashFS files are filesystems, and need to be mounted via a Singularity container. 
 
 More information about SquashFS through Singularity can be found [here](https://github.com/aces/sing-squashfs-support).
+
+##### Process to access the fMRI output SquashFS files
+
+Once you are in the fmri directory, please follow the steps as per:
+
+1. Load the Singularity module on Beluga: `module load apptainer-suid`
