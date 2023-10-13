@@ -27,13 +27,20 @@ The dataset is available on Beluga to UK Biobank users at the following path:
 
 #### How to access the fMRI output data files
 
-As explained in [section 5.2](5.2.Accessing-Imaging-Data), the imaging data is made available through a series of SquashFS files on the Beluga system of Compute Canada. These SquashFS files are filesystems, and need to be mounted via a Singularity container. 
+As explained in [section 5.2](5.2.Accessing-Imaging-Data), the imaging data is made available through a series of SquashFS files on the Beluga system of Compute Canada. These SquashFS files are filesystems, and need to be mounted via an Apptainer container. 
 
-More information about SquashFS through Singularity can be found [here](https://github.com/aces/sing-squashfs-support).
+More information about SquashFS through Apptainer can be found [here](https://github.com/aces/sing-squashfs-support).
 
 ##### Process to access the fMRI output SquashFS files
 
-Once you are in the fmri directory, please follow the steps as per:
+Once you are in the `fmri` directory, please follow the steps:
 
-1. Load the Singularity module on Beluga: `module load apptainer-suid`
+1. Load the Apptainer module on Beluga: `module load apptainer-suid`
 2. [Mounting a SquashFS file](https://github.com/neurohub/neurohub_documentation/wiki/5.2.Accessing-Imaging-Data#mounting-a-squashfs-file)
+      * use the `--overlay `to mount files. The following example will allow you to have a look at the files, with the first squashfs file mounted:
+`> $ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs sing_squashfs.sif `
+      
+      * To get multiple squashfs files you can `overlay` the files:
+`> $ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs --overlay fmriprep_039_2xxxxx2-2xxxxx1.sqfs sing_squashfs.sif `
+
+
