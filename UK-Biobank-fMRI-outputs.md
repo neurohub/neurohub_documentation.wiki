@@ -47,4 +47,6 @@ To access the files, kindly follow the steps:
 3. You can now look at the subjects, available under the path `/neurohub/ukbb/derivatives/fMRIPrep`
 4. Exit to quit the container.
 
-Note: detailed information on how to access the files is provided under `fMRI` in the `README `file.
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**Note**:
+
+More information on how to access the files is provided under `fMRI` in the `README `file.
