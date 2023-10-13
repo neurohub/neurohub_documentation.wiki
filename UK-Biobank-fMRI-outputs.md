@@ -45,7 +45,7 @@ To access the files, kindly follow the steps:
    `$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs --overlay fmriprep_039_2xxxxx2-2xxxxx1.sqfs sing_squashfs.sif`
 
 3. You can now look at the subjects, available under the path `/neurohub/ukbb/derivatives/fMRIPrep`
-4. Exit to quit the container.
+4. Type `exit` to quit the container.
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**Note**:
 
