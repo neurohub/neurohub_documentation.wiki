@@ -39,9 +39,9 @@ Once you are in the `fmri` directory, please follow the steps:
 2. [Mounting a SquashFS file](https://github.com/neurohub/neurohub_documentation/wiki/5.2.Accessing-Imaging-Data#mounting-a-squashfs-file)   
       * Use the `--overlay `to mount files. The following will allow you to have a look at one file:
 
-`$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs sing_squashfs.sif`    
+   `$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs sing_squashfs.sif`    
       * To get multiple squashfs files you can `overlay` the files:
 
-`$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs --overlay fmriprep_039_2xxxxx2-2xxxxx1.sqfs sing_squashfs.sif`
+   `$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs --overlay fmriprep_039_2xxxxx2-2xxxxx1.sqfs sing_squashfs.sif`
 
 
