@@ -1,7 +1,7 @@
-fMRIPrep preprocessed data for all participants with imaging data are now available to access through CBRAIN and Beluga. 
+fMRIPrep preprocessed data for all participants with imaging data are available to access through CBRAIN and Beluga. 
 Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the outputs have been packaged for user-level access.
 
-**Prerequisite**: UK Biobank granted access is required to access the outputs data.
+**Prerequisite**: UK Biobank granted access is required to access the output data.
 
 ### 1. Access the fMRI outputs in [CBRAIN](https://cbrain.ca/)
 
