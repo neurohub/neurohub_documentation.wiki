@@ -15,6 +15,10 @@ Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the
  
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/06c9b32d-0be1-4b56-942f-c33f4a361638)</kbd>
 
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**Tips**:
+
+If you are interested in extracting only specific files from the outputs, consider using [SimpleFileExtractor](https://github.com/aces/cbrain/wiki/SimpleFileExtractor). It is fast and simple way 
+
 ### 2. Access the fMRI outputs in Beluga
 
 The dataset is available on Beluga to UK Biobank users at the following path:
