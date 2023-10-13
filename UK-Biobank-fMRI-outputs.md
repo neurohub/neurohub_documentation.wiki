@@ -31,9 +31,8 @@ As explained in [section 5.2](5.2.Accessing-Imaging-Data), the imaging data is m
 
 More information about SquashFS through Apptainer can be found [here](https://github.com/aces/sing-squashfs-support).
 
-##### Process to access the fMRI output SquashFS files
-
-Once you are in the `fmri` directory, please follow the steps:
+Once you are in the `fmri` directory, please note each SquashFS file contains about 200 subjects.
+To access the files, kindly follow the steps:
 
 1. Load the Apptainer module on Beluga: `module load apptainer-suid`
 2. [Mounting a SquashFS file](https://github.com/neurohub/neurohub_documentation/wiki/5.2.Accessing-Imaging-Data#mounting-a-squashfs-file)   
@@ -45,4 +44,5 @@ Once you are in the `fmri` directory, please follow the steps:
 
    `$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs --overlay fmriprep_039_2xxxxx2-2xxxxx1.sqfs sing_squashfs.sif`
 
-
+3. You can now look at the subjects, available under the path `/neurohub/ukbb/derivatives/fMRIPrep`
+4. Exit to quit the container.
