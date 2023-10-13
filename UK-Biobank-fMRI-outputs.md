@@ -5,15 +5,15 @@ Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the
 
 ### 1. Access the fMRI outputs in [CBRAIN](https://cbrain.ca/)
 
-* Go to the project tab and search for **NH-UKBB-FMRIPrep** project.
+* Go to the project tab and search for **NeuroHub-UK-Biobank** project.
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/8532c980-f8bc-4127-b563-3c8679c2d7d5)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/4793435b-e3b3-458f-891e-3356f28fb6cb)</kbd>
 
 * Select the type of files _fMRIPrep output_
 
 37732 fMRIPrep outputs will be displayed:
  
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/06c9b32d-0be1-4b56-942f-c33f4a361638)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/6cf249d1-136c-47c7-b9e5-b7d391c123bd)</kbd>
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**Tips**:
 
