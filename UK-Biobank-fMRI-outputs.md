@@ -37,11 +37,12 @@ Once you are in the `fmri` directory, please follow the steps:
 
 1. Load the Apptainer module on Beluga: `module load apptainer-suid`
 2. [Mounting a SquashFS file](https://github.com/neurohub/neurohub_documentation/wiki/5.2.Accessing-Imaging-Data#mounting-a-squashfs-file)
-      * use the `--overlay `to mount files. The following example will allow you to have a look at the files, with the first squashfs file mounted:
+      * Use the `--overlay `to mount files. The following example will allow you to have a look at the files, with the first squashfs file mounted:
 
-`$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs sing_squashfs.sif `
+`$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs sing_squashfs.sif`
+      
       * To get multiple squashfs files you can `overlay` the files:
 
-`$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs --overlay fmriprep_039_2xxxxx2-2xxxxx1.sqfs sing_squashfs.sif `
+`$ apptainer shell --overlay fmriprep_000_1xxxxx1-1xxxxx6.sqfs --overlay fmriprep_039_2xxxxx2-2xxxxx1.sqfs sing_squashfs.sif`
 
 
