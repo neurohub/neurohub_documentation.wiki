@@ -36,3 +36,4 @@ More information about SquashFS through Singularity can be found [here](https://
 Once you are in the fmri directory, please follow the steps as per:
 
 1. Load the Singularity module on Beluga: `module load apptainer-suid`
+2. [Mounting a SquashFS file](https://github.com/neurohub/neurohub_documentation/wiki/5.2.Accessing-Imaging-Data#mounting-a-squashfs-file)
