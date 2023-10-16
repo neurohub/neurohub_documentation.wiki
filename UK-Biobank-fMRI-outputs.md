@@ -31,7 +31,7 @@ The dataset is available on Beluga to UK Biobank users at the following path:
 
 As advised in [section 5.2](5.2.Accessing-Imaging-Data), the imaging data is made available through a series of **SquashFS** files on the Beluga system of Alliance. These SquashFS files are filesystems and need to be mounted via an Apptainer container. 
 
-More information about SquashFS through Apptainer can be found [here](https://github.com/aces/sing-squashfs-support).
+More information about **SquashFS through Apptainer** can be found [here](https://github.com/aces/apptainer-squashfs-support).
 
 Once you are in the `fmri` directory, please note each SquashFS file contains about 200 subjects.
 To access the files, kindly follow the steps:
