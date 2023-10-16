@@ -11,7 +11,7 @@ To access the outputs in CBRAIN, you will have to be a member of the project Neu
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/4793435b-e3b3-458f-891e-3356f28fb6cb)</kbd>
 
-* Select the file type _fMRIPrep Output_
+* Select the File Type _fMRIPrep Output_
 
 37732 fMRIPrep outputs will be displayed:
  
