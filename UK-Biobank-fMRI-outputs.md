@@ -5,9 +5,10 @@ Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the
 
 ### 1. Access the fMRI outputs in [CBRAIN](https://cbrain.ca/)
 
+To access the outputs in CBRAIN, you will have to be a member of the project NeuroHub UK Biobank. 
+
 * Go to the project tab and search for **NeuroHub-UK-Biobank** project.
 
-To access the outputs in CBRAIN, you will have to be a member of the project Neuro UK Biobank 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/4793435b-e3b3-458f-891e-3356f28fb6cb)</kbd>
 
 * Select the file type _fMRIPrep Output_
