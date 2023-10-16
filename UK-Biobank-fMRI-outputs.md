@@ -13,7 +13,7 @@ To access the outputs in CBRAIN, you will have to be a member of the project Neu
 
 * Select the File Type _fMRIPrep Output_
 
-37732 fMRIPrep outputs will be displayed:
+The 37,732 fMRIPrep outputs will be displayed:
  
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/6cf249d1-136c-47c7-b9e5-b7d391c123bd)</kbd>
 
