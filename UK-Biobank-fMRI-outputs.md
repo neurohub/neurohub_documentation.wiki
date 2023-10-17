@@ -36,7 +36,7 @@ More information about **SquashFS through Apptainer** can be found [here](https:
 Once you are in the `fmri` directory, please note each SquashFS file contains about 200 subjects.
 To access the files, kindly follow the steps:
 
-1. Load the Apptainer module on Beluga: `module load apptainer-suid`
+1. Load the Apptainer module on Beluga: `module load apptainer`
 2. [Mounting a SquashFS file](https://github.com/neurohub/neurohub_documentation/wiki/5.2.Accessing-Imaging-Data#mounting-a-squashfs-file)   
       * Use the `--overlay `to mount files. The following will allow you to have a look at one file:
 
