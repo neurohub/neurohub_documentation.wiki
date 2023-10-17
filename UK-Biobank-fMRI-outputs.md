@@ -51,4 +51,4 @@ To access the files, kindly follow the steps:
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**Note**:
 
-More information on how to access the files is provided under `fMRI` folder in the `fmriprep_README.txt `file.
+More information on how to access the files is provided direclty under `fMRI` folder in the `fmriprep_README.txt `file.
