@@ -33,7 +33,7 @@ As advised in [section 5.2](5.2.Accessing-Imaging-Data), the imaging data is mad
 
 More information about **SquashFS through Apptainer** can be found [here](https://github.com/aces/apptainer-squashfs-support).
 
-Once you are in the `fmri` directory, please note each SquashFS file contains about 200 subjects.
+Once you are in the `fmriprep` directory, please note each SquashFS file contains about 200 subjects.
 To access the files, kindly follow the steps:
 
 1. Load the Apptainer module on Beluga: `module load apptainer`
@@ -51,4 +51,4 @@ To access the files, kindly follow the steps:
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**Note**:
 
-More information on how to access the files is provided directly under `fMRI` folder in the `fmriprep_README.txt `file.
+More information on how to access the files is provided directly under `fmriprep` folder in the `fmriprep_README.txt `file.
