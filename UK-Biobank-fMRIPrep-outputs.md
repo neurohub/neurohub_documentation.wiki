@@ -19,9 +19,9 @@ The 37,732 fMRIPrep outputs will be displayed:
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**Tips**:
 
-If you are interested in extracting only specific files from the fMRIPrep outputs, consider running [SimpleFileExtractor](https://github.com/aces/cbrain/wiki/SimpleFileExtractor) in CBRAIN. As an example, you are looking into 20 fMRI Ouputs but only need thickness and surface files, then you can select those 20 outputs and launch [SimpleFileExtractor](https://github.com/aces/cbrain/wiki/SimpleFileExtractor) directly in CBRAIN.
+If you are interested in extracting only specific files from the fMRIPrep outputs, consider running [SimpleFileExtractor](https://github.com/aces/cbrain/wiki/SimpleFileExtractor) in CBRAIN. As an example, you are looking into 20 fMRIPrep Ouputs but only need thickness and surface files, then you can select those 20 outputs and launch [SimpleFileExtractor](https://github.com/aces/cbrain/wiki/SimpleFileExtractor) directly in CBRAIN.
 
-### 2. Access the fMRI outputs in Beluga
+### 2. Access the fMRIPrep outputs in Beluga
 
 The dataset is available on Beluga to UK Biobank users at the following path:
 
