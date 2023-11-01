@@ -21,7 +21,7 @@ If you have questions regarding this documentation, please contact support@neuro
   5. [Jupyter Notebooks in NeuroHub](2.5.Jupyter-Notebooks)
   6. [Messaging in NeuroHub](2.6.Messaging-in-NeuroHub)
   7. [Accessing datasets from the Canadian Open Neuroscience Platform (CONP)](2.7.Accessing-datasets-from-the-Canadian-Open-Neuroscience-Platform-(CONP))
-  8. [Accessing the HCP(Human Connectome Project) datasets](2.8.Accessing-the-HCP-(Human-Connectome-Project)-datasets)
+  8. [Accessing the HCP (Human Connectome Project) datasets](2.8.Accessing-the-HCP-(Human-Connectome-Project)-datasets)
   9. [Accessing the UK BIOBANK](2.9.Accessing-the-UK-BIOBANK)
 
 #### 3. [Examples](3.0.Examples)
