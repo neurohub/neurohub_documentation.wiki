@@ -9,7 +9,7 @@ To access the outputs in CBRAIN, you will have to be a member of the project Neu
 
 * Go to the project tab and search for **NeuroHub-UK-Biobank** project.
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/4793435b-e3b3-458f-891e-3356f28fb6cb)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/f592e8e3-75cc-45bc-9ca7-c32e7372b61d)</kbd>
 
 * Select the File Type _fMRIPrep Output_
 
