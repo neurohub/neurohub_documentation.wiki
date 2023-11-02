@@ -15,7 +15,7 @@ To access the outputs in CBRAIN, you will have to be a member of the project Neu
 
 The 37,732 fMRIPrep outputs will be displayed:
  
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/6cf249d1-136c-47c7-b9e5-b7d391c123bd)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/37e431ca-74b2-4713-94ee-0db014796033)</kbd>
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**Tips**:
 
