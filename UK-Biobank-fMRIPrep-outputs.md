@@ -1,6 +1,13 @@
 fMRIPrep preprocessed data for all participants with imaging data are available to access through CBRAIN and Beluga. 
 Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the outputs have been packaged for user-level access.
 
+Please note the fMRIPrep task parameters include the following output spaces: 
+
+* "anat" 
+* "fsaverage" 
+* "MNI152NLin6Asym" 
+* "MNI152NLin2009cAsym:res-2"
+
 **Prerequisite**: UK Biobank granted access is required to access the output data.
 
 ### 1. Access the fMRIPrep outputs in [CBRAIN](https://cbrain.ca/)
