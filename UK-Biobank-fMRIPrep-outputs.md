@@ -1,6 +1,14 @@
 fMRIPrep preprocessed data for all participants with imaging data are available to access through CBRAIN and Beluga. 
 Preprocessing of the nearly 40k subjects has been completed using CBRAIN and the outputs have been packaged for user-level access.
 
+### Some background
+
+The outputs of the fMRIPrep pipeline run over 37,732 subjects from the UK Biobank dataset with neuroimaging data have been generated and are available on both the CBRAIN portal and directly on Beluga.
+
+The dataset is voluminous. It contains 16,935,185 files and uses 117 terabytes of disk space. It took nearly 5 months for the Alliance supercomputers to produce the files, and from the perspective of these computers, over 103 years of computing time. During processing, over two billion intermediate files were produced.
+
+Because of the huge volume of data, we kindly ask our community to not make full copies of these outputs.
+
 Please note the fMRIPrep task parameters include the following output spaces: 
 
 * "anat" 
