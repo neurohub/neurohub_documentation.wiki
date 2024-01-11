@@ -2,7 +2,7 @@ The original set of 39,207 CIVET outputs of the UK Biobank was constructed for p
 
 * We have added 4,532 CIVET outputs for the participants with **session 3** scans.
 
-* 43,721 Civet Outputs have been extended with the **AAL** and **DKT** atlases.
+* 43,721 CIVET Outputs have been extended with the **AAL** and **DKT** atlases.
 That includes 39,189 outputs for session-2, and 4,532 outputs for session-3.
 
 The data are available to access, visualize and process through [CBRAIN](https://cbrain.ca/) but also with the [LORIS DQT](https://ukbb.loris.ca/).
@@ -13,7 +13,7 @@ CIVET outputs data are directly available to vizualize and process in CBRAIN und
 
 From the project page, select the NeuroHub-UK-Biobank, and go to Files. Then you can filter by type of files and search by name (**ses2**/**ses3**/**_ses-**)
 
-Please note:
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">
 
 *  CIVET OUTPUTS `session 2` includes files whose names include **_ses-** and **ses2**.
 Hence a total of` 38,201 + 988 files = 39,189`
