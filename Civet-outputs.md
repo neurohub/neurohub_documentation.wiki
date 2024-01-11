@@ -16,7 +16,8 @@ From the project page, select the NeuroHub-UK-Biobank, and go to Files. Then you
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**FILE NAME** 
 
 * CIVET OUTPUTS `session 2` includes files whose names include **_ses-** and **ses2**.
-A total of: ` 38,201 + 988 files = 39,189`
+
+A total of ` 38,201 + 988 files = 39,189`
 
 * CIVET OUTPUTS `session 3`, a total of 4,532 files.
  
