@@ -17,7 +17,7 @@ From the project page, select the NeuroHub-UK-Biobank, and go to Files. Then you
 
 * CIVET OUTPUTS `session 2` includes files whose names include **_ses-** and **ses2**.
 
-Currently a total of 38,201 + 988 files = 39,189.
+Currently, a total of 38,201 + 988 files = 39,189.
 
 * CIVET OUTPUTS `session 3`, currently a total of 4,532 files.
  
