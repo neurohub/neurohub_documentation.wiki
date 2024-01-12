@@ -11,7 +11,7 @@ The data are available to access, visualize and process through [CBRAIN](https:/
 
 CIVET outputs data are directly available to vizualize and process in CBRAIN under the project NeuroHub-UK-Biobank.
 
-From the project page, select the NeuroHub-UK-Biobank, and go to Files. Then you can filter by type of files and search by name (**ses2**/**ses3**/**_ses-**)
+From the project page, select the NeuroHub-UK-Biobank, and go to Files. Then, you can filter by type of files and search by name (**ses2**/**ses3**/**_ses-**)
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**FILE NAME** 
 
