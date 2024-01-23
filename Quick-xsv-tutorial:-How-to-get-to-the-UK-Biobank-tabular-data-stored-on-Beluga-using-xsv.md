@@ -37,7 +37,9 @@ Currently, 23 122 fields are associated with about 500K UK Biobank subjects
 `xsv headers current.csv | grep 41202`
 
 Files that contain data on an individual participant are named in this fashion:
-<EID>_<FIELD-ID>_<INSTANCE-ID>_<ARRAY-ID>.<SUFFIX>
+
+`<EID> <FIELD-ID> <INSTANCE-ID> <ARRAY-ID>.<SUFFIX>`
+
 Hence, you will get all the data fields 41202 (associated with each of its arrays, here a total of 79 arrays) 
 
 ```18503  41202-0.0
