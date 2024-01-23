@@ -68,8 +68,7 @@ To get the subject (patient) number associated you can select 1, (as the patient
 
 * Looking for patients correlating with the second-scan date
 
-_Data-Field 41280_
-_Description: Date of first in-patient diagnosis - ICD10_
+_[Data field 41280](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41280)_
 
 `xsv headers current.csv | grep 41280`
 
