@@ -42,19 +42,18 @@ Files that contain data on an individual participant are named in this fashion:
 
 Hence, you will get all the data fields 41202 (associated with each of its arrays, here a total of 79 arrays) 
 
-```18503  41202-0.0
-   18504  41202-0.1
-   18505  41202-0.2
-   18506  41202-0.3
-   18507  41202-0.4
-....
-   18579  41202-0.76
-   18580  41202-0.77
-   18581  41202-0.78
-   18582  41202-0.79```
+`   18503  41202-0.0`
+   `18504  41202-0.1`
+   `18505  41202-0.2`
+   `18506  41202-0.3`
+   `18507  41202-0.4`
+`....`
+   `18579  41202-0.76`
+   `18580  41202-0.77`
+   `18581  41202-0.78`
+   `18582  41202-0.79`
 
-
-4. Extract the **41202** data
+4. Extract the 41202 data
 
 You can use xsv and **select** the data from the range of column associated, here column 18503 to 18582.
 
