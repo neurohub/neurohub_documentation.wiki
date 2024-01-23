@@ -1,6 +1,6 @@
 ### How to get to the UK Biobank tabular (clinical/phenotypic) data stored on Beluga
 
-Note: you can also access the associated raw T1, FLAIR, and SWI imaging on Beluga.
+Please note you can also access the associated raw T1, FLAIR, and SWI imaging on Beluga.
 
 #### Test case: SARS-CoV-2 data associated with changes in brain structure  
 
