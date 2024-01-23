@@ -1,4 +1,4 @@
-#### How to get to the UK BB tabular (clinical/phenotypic) data stored on Beluga
+### How to get to the UK BB tabular (clinical/phenotypic) data stored on Beluga
 
 Note: you can also access the associated raw T1, FLAIR, and SWI imaging on Beluga.
 
@@ -6,7 +6,7 @@ Test case: SARS-CoV-2 data associated with changes in brain structure in UK Biob
 
 Question: identify the subjects that might have been tested positive by correlating with the second-scan date
 
-### What we have in BELUGA:
+#### What we have in BELUGA:
 
 **5061** participants with an ICD (International Classification Disease) code of U07.1. (covid tested positive)
 
@@ -14,7 +14,7 @@ We are looking for the 1000 participants who got Covid between their first and s
 
 The ICD and IDP(imaging-derived phenotypes) information are in a big CSV table (separate from the bulk data). 
 
-The data field providing the information we are looking for is: 
+The data field we are looking for is: 
 **Data field 41202 Diagnoses - main ICD10**
 https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41202
 
@@ -44,16 +44,15 @@ Hence, you will get all the data fields 41202 (associated with each of its array
    18504  41202-0.1
    18505  41202-0.2
    18506  41202-0.3
-   18507  41202-0.4```
+   18507  41202-0.4
 ....
-
-```18579  41202-0.76
+   18579  41202-0.76
    18580  41202-0.77
    18581  41202-0.78
    18582  41202-0.79```
 
 
-4. Extract the 41202 data
+4. Extract the **41202** data
 
 You can use xsv and **select** the data from the range of column associated, here column 18503 to 18582.
 
