@@ -47,7 +47,7 @@ Hence, you will get all the data fields 41202 (associated with each of its array
    18505  41202-0.2
    18506  41202-0.3
    18507  41202-0.4
-....
+
    18579  41202-0.76
    18580  41202-0.77
    18581  41202-0.78
@@ -61,4 +61,4 @@ You can use xsv and **select** the data from the range of column associated, her
 
 To get the subject (patient) number associated you can select 1, (as the patient number is the first column of the file)
 
-`xsv select **1**,18503-18582 current.csv `
+`xsv select 1,18503-18582 current.csv `
