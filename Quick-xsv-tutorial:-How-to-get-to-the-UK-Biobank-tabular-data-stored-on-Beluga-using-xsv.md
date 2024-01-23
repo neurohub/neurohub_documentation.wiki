@@ -51,8 +51,8 @@ Hence, you will get all the data fields 41202 (associated with each of its array
    18579  41202-0.76
    18580  41202-0.77
    18581  41202-0.78
-   18582  41202-0.79```
-
+   18582  41202-0.79
+```
 4. Extract the 41202 data
 
 You can use xsv and **select** the data from the range of column associated, here column 18503 to 18582.
