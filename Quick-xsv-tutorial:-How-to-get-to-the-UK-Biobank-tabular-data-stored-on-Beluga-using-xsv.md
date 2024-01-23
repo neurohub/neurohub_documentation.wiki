@@ -32,7 +32,7 @@ _This field is a summary of the distinct primary/main diagnosis codes a particip
 Note: the result is the number of Data fields and its column number.
 Currently, 23 122 fields are associated with about 500K UK Biobank subjects  
 
-3. Looking for data field **41202** with `grep`
+* Looking for data field **41202** with `grep`
 
 `xsv headers current.csv | grep 41202`
 
@@ -53,7 +53,7 @@ Hence, you will get all the data fields 41202 (associated with each of its array
    18581  41202-0.78
    18582  41202-0.79
 ```
-4. Extract the 41202 data
+* Extract the 41202 data
 
 You can use xsv and **select** the data from the range of column associated, here column 18503 to 18582.
 
@@ -63,11 +63,11 @@ To get the subject (patient) number associated you can select 1, (as the patient
 
 `xsv select 1,18503-18582 current.csv `
 
-5. Looking for subjects associated with code U071
+* Looking for subjects associated with code U071
 
 `xsv select 1,18503-18582 current.csv | grep U071`
 
-6 Looking for patients correlating with the second-scan date
+* Looking for patients correlating with the second-scan date
 
 Data-Field 41280
 _Description: Date of first in-patient diagnosis - ICD10_
@@ -78,6 +78,6 @@ Example grep patients diagnosed in 2021:
 
 ` xsv select 1,19888-20146 current.csv | grep 2021`
 
-7. Combine both results by selecting subjects tested `positive` after _2021-06_ (for example)
+* Combine both results by selecting subjects tested `positive` after _2021-06_ (for example)
 
 `xsv select  1,18503-18582,1,19888-20146 current.csv | grep U071 | grep 2021-06`
