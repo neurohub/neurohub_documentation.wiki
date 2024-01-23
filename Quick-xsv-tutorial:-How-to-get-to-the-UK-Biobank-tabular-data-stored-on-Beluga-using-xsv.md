@@ -8,9 +8,9 @@ Question: identify the subjects who tested positive by correlating with the seco
 
 #### What we have in BELUGA:
 
-**5061** participants with an ICD (International Classification Disease) code of _ U07.1._ (covid tested positive)
+**5061** participants with an ICD (International Classification Disease) code of **U07.1** (covid tested positive)
 
-We are looking for the 1000 participants who got Covid between their first and second scans.
+We are looking for participants who got Covid between their first and second scans.
 
 The ICD and IDP(imaging-derived phenotypes) information are in a big CSV table (separate from the bulk data). 
 
