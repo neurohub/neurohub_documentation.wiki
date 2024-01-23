@@ -71,8 +71,8 @@ To get the subject (patient) number associated you can select 1, (as the patient
 _[Data field 41280](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41280)_
 
 `xsv headers current.csv | grep 41280`
-
-Example grep patients diagnosed in 2021:
+ 
+`grep` patients diagnosed in 2021 for example:
 
 ` xsv select 1,19888-20146 current.csv | grep 2021`
 
