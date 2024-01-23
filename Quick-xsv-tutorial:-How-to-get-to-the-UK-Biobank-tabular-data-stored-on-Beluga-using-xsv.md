@@ -15,6 +15,7 @@ We are looking for participants who got Covid between their first and second sca
 The ICD and IDP(imaging-derived phenotypes) information are in a big CSV table (separate from the bulk data). 
 
 The data field we are looking for is: 
+
 **Data field 41202 Diagnoses - main ICD10**
 https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41202
 
