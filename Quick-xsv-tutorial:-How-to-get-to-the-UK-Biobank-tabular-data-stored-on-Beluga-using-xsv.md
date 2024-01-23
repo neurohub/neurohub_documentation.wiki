@@ -2,9 +2,9 @@
 
 Note: you can also access the associated raw T1, FLAIR, and SWI imaging on Beluga.
 
-#### Test case: SARS-CoV-2 data associated with changes in brain structure in UK Biobank 
+#### Test case: SARS-CoV-2 data associated with changes in brain structure  
 
-Question: identify the subjects that might have been tested positive by correlating with the second-scan date
+Question: identify the subjects who tested positive by correlating with the second-scan date
 
 #### What we have in BELUGA:
 
