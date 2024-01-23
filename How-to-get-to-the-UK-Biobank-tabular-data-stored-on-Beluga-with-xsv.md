@@ -28,7 +28,7 @@ _This field is a summary of the distinct primary/main diagnosis codes a particip
 
 `xsv headers current.csv` 
 
-Note: the result is the number of Data fields and its column number.
+The result is the list of Data fields and their column number.
 Currently, 23 122 fields are associated with about 500K UK Biobank subjects  
 
 * Looking for data field _41202_ with `grep`
