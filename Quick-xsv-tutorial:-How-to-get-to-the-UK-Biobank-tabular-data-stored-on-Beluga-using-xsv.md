@@ -62,3 +62,22 @@ You can use xsv and **select** the data from the range of column associated, her
 To get the subject (patient) number associated you can select 1, (as the patient number is the first column of the file)
 
 `xsv select 1,18503-18582 current.csv `
+
+5. Looking for subjects associated with code U071
+
+`xsv select 1,18503-18582 current.csv | grep U071`
+
+6 Looking for patients correlating with the second-scan date
+
+Data-Field 41280
+_Description: Date of first in-patient diagnosis - ICD10_
+
+`xsv headers current.csv | grep 41280`
+
+Example grep patients diagnosed in 2021:
+
+` xsv select 1,19888-20146 current.csv | grep 2021`
+
+7. Combine both results by selecting subjects tested `positive` after _2021-06_ (for example)
+
+`xsv select  1,18503-18582,1,19888-20146 current.csv | grep U071 | grep 2021-06`
