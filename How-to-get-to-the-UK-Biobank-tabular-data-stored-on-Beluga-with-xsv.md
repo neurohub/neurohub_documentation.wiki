@@ -16,8 +16,7 @@ The ICD and IDP(imaging-derived phenotypes) information are in a big CSV table (
 
 The data field we are looking for is: 
 
-_Data field 41202 Diagnoses - main ICD10_
-https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41202
+_[Data field 41202](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41202)_
 
 _This field is a summary of the distinct primary/main diagnosis codes a participant has had recorded across all their hospital inpatient records. Diagnoses are coded according to the International Classification of Diseases version-10 (ICD-10)._
 
