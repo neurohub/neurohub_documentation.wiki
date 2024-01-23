@@ -23,8 +23,7 @@ _This field is a summary of the distinct primary/main diagnosis codes a particip
 
 ### Step-by-step process:
 
-1. Go to the `Tabular` directory and look for the `current.csv` file
-All the data fields are available in current.csv
+1. Go to the `Tabular` directory and look for the `current.csv` file which contains all the updated data fields available.
 
 2. The option `headers` of `xsv`  will show you the headers of csv file which is the complete list of data fields currently available in Beluga 
 
