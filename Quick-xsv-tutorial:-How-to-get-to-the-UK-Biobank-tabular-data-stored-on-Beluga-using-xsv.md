@@ -16,7 +16,7 @@ The ICD and IDP(imaging-derived phenotypes) information are in a big CSV table (
 
 The data field we are looking for is: 
 
-**Data field 41202 Diagnoses - main ICD10**
+_Data field 41202 Diagnoses - main ICD10_
 https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41202
 
 _This field is a summary of the distinct primary/main diagnosis codes a participant has had recorded across all their hospital inpatient records. Diagnoses are coded according to the International Classification of Diseases version-10 (ICD-10)._
@@ -69,7 +69,7 @@ To get the subject (patient) number associated you can select 1, (as the patient
 
 * Looking for patients correlating with the second-scan date
 
-Data-Field 41280
+_Data-Field 41280_
 _Description: Date of first in-patient diagnosis - ICD10_
 
 `xsv headers current.csv | grep 41280`
