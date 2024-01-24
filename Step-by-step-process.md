@@ -1,5 +1,5 @@
 
-#### 1. `current.csv `
+#### 1. `current.csv ` file
 
 Available at the following path `/lustre03/project/6008063/neurohub/ukbb/new/Tabular/current.csv`,  it is the last updated UK Biobank data set available on Beluga.
 
