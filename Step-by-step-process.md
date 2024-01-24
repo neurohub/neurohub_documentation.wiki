@@ -21,7 +21,7 @@ Files that contain data on an individual participant are named in this fashion:
 
 `<EID>''<FIELD-ID>''<INSTANCE-ID>''<ARRAY-ID>`
 
-The outcome will be all the data fields 41202 associated with the arrays, here a total of 79 arrays. 
+The outcome will be the _41202_ data field associated with the array, here a total of 79 arrays. 
 
 ```18503  41202-0.0
    18504  41202-0.1
