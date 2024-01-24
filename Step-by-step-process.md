@@ -5,7 +5,7 @@ Available on `/lustre03/project/6008063/neurohub/ukbb/new/Tabular/current.csv`, 
 
 #### 2. `xsv` with the option `headers`  
 
-The command will show the headers of the CSV file, the complete list of data fields with their column number. available in Beluga. 
+The command will show the headers of the CSV file, the complete list of data fields with their column number. 
 
 `xsv headers current.csv` 
 
