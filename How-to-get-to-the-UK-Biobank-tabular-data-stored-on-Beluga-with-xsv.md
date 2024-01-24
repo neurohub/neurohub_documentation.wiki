@@ -39,7 +39,7 @@ Currently, 23 122 fields are associated with about 500K UK Biobank subjects
 
 Files that contain data on an individual participant are named in this fashion:
 
-`<EID>_<FIELD-ID>_<INSTANCE-ID>_<ARRAY-ID>.<SUFFIX>`
+`<EID>_<FIELD-ID>_<INSTANCE-ID>_<ARRAY-ID>`
 
 Hence, you will get all the data fields 41202 (associated with each of its arrays, here a total of 79 arrays) 
 
@@ -58,7 +58,7 @@ Hence, you will get all the data fields 41202 (associated with each of its array
 
 You can use xsv and **select** the data from the range of column associated, here column 18503 to 18582.
 
-`xsv select 18503 -18582 current.csv`
+`xsv select 18503-18582 current.csv`
 
 To get the subject (patient) number associated you can select 1, (as the patient number is the first column of the file)
 
