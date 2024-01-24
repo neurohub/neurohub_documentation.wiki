@@ -49,7 +49,7 @@ To get the subject number (EID) you can select 1, (as the patient number is the 
 
 `xsv select 1,18503-18582 current.csv | grep U071`
 
-#### 6. Extract subjects correlating with the second-scan date (_[Data field 41280](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41280)_)
+#### 6. Extract subjects correlating with the second-scan date ( Data field _[41280](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41280)_)
 
 `xsv headers current.csv | grep 41280`
  
