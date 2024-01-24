@@ -1,6 +1,6 @@
-The ICD and IDP(imaging-derived phenotypes) information are available in `current.csv`, a big CSV table (separate from the bulk data). 
+The ICD and IDP(imaging-derived phenotypes) information are available in `current.csv` file, a big CSV table (separate from the bulk data). 
 
-#### 1. `current.csv ` file
+#### 1. `current.csv ` 
 
 Available on `/lustre03/project/6008063/neurohub/ukbb/new/Tabular/current.csv`,  you will find the most updated UK Biobank data set available on Beluga.
 
