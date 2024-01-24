@@ -61,3 +61,7 @@ To get the subject number (EID) you can select 1, (as the patient number is the 
 #### 6. Combine both results by selecting subjects coded _U071_ after _2021-06_ (for example)
 
 `xsv select  1,18503-18582,1,19888-20146 current.csv | grep U071 | grep 2021-06`
+
+#### 7. What we have in BELUGA:
+
+**5061** participants with an ICD (International Classification Disease) code of **U07.1** (covid tested positive)
