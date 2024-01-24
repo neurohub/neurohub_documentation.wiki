@@ -38,7 +38,7 @@ You can use xsv and **select** the data from the range of column associated, her
 
 `xsv select 18503-18582 current.csv`
 
-To get the subject (patient) number associated you can select 1, (as the patient number is the first column of the file)
+To get the subject number (EID) you can select 1, (as the patient number is the first column of the file)
 
 `xsv select 1,18503-18582 current.csv `
 
