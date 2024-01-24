@@ -1,16 +1,18 @@
 
-#### 1. Go to the `Tabular` directory and look for the `current.csv` file which is the latest updated version.
+#### 1. 'current.csv' 
 
-`/lustre03/project/6008063/neurohub/ukbb/new/Tabular/current.csv`
+Available at the following path `/lustre03/project/6008063/neurohub/ukbb/new/Tabular/current.csv` path,  you will have the most updated UK Biobank data set available on Beluga.
 
-* Running `xsv` with the option `headers`  will show you the headers of the CSV file aka the complete list of data fields available in Beluga. 
+#### 2. `xsv` with the option `headers`  
+
+The command will show the headers of the CSV file aka the complete list of data fields available in Beluga. 
 
 `xsv headers current.csv` 
 
 The result is the list of Data fields and their column number.
 Currently, 23 122 fields are associated with about 500K UK Biobank subjects  
 
-#### 2. Looking for data field _41202_ with `grep`
+#### 3.` Grep` data field _41202_ 
 
 `xsv headers current.csv | grep 41202`
 
@@ -18,7 +20,7 @@ Files that contain data on an individual participant are named in this fashion:
 
 `<EID>''<FIELD-ID>''<INSTANCE-ID>''<ARRAY-ID>`
 
-Hence, you will get all the data fields 41202 (associated with each of its arrays, here a total of 79 arrays) 
+The outcome will be all the data fields 41202 associated with the arrays, here a total of 79 arrays. 
 
 ```18503  41202-0.0
    18504  41202-0.1
@@ -31,7 +33,7 @@ Hence, you will get all the data fields 41202 (associated with each of its array
    18581  41202-0.78
    18582  41202-0.79
 ```
-#### 3. Extract the _41202_ data
+#### 4. Extract the _41202_ data
 
 You can use xsv and **select** the data from the range of column associated, here column 18503 to 18582.
 
@@ -41,11 +43,11 @@ To get the subject (patient) number associated you can select 1, (as the patient
 
 `xsv select 1,18503-18582 current.csv `
 
-#### 4. Looking for subjects associated with code _U071_
+#### 5. Subjects with code _U071_
 
 `xsv select 1,18503-18582 current.csv | grep U071`
 
-#### 5. Looking for patients correlating with the second-scan date
+#### 6. Subjects correlating with the second-scan date
 
 _[Data field 41280](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41280)_
 
@@ -55,6 +57,6 @@ _[Data field 41280](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41280)_
 
 ` xsv select 1,19888-20146 current.csv | grep 2021`
 
-#### 6. Combine both results by selecting subjects tested `positive` after _2021-06_ (for example)
+#### 6. Combine both results by selecting subjects coded _U071_ after _2021-06_ (for example)
 
 `xsv select  1,18503-18582,1,19888-20146 current.csv | grep U071 | grep 2021-06`
