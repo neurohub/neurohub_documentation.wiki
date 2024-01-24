@@ -11,7 +11,7 @@ The command will show the headers of the CSV file, the complete list of data fie
 
 Currently 21,407 data fields are associated with about 0.5 million UK Biobank subjects.  
 
-#### 3. ICD10 encoded subjects (data field [41202](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41202))
+#### 3. Diagnoses - main ICD10 (data field [41202](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41202))
 
 You can extract the data using the `grep` command
 
