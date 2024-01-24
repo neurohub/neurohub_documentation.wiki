@@ -22,9 +22,11 @@ _This field is a summary of the distinct primary/main diagnosis codes a particip
 
 ### Step-by-step process:
 
-* Go to the `Tabular` directory and look for the `current.csv` file which is the latest updated data version.
+* Go to the `Tabular` directory and look for the `current.csv` file which is the latest updated version.
 
-* Running `xsv` with the option `headers`  will show you the headers of csv file aka the complete list of data fields available in Beluga. 
+`/lustre03/project/6008063/neurohub/ukbb/new/Tabular/current.csv`
+
+* Running `xsv` with the option `headers`  will show you the headers of the CSV file aka the complete list of data fields available in Beluga. 
 
 `xsv headers current.csv` 
 
