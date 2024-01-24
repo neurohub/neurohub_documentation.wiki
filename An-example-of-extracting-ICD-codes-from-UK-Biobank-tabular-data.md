@@ -39,7 +39,7 @@ Currently, 23 122 fields are associated with about 500K UK Biobank subjects
 
 Files that contain data on an individual participant are named in this fashion:
 
-`<EID>_<FIELD-ID>_<INSTANCE-ID>_<ARRAY-ID>`
+`<EID>''<FIELD-ID>''<INSTANCE-ID>''<ARRAY-ID>`
 
 Hence, you will get all the data fields 41202 (associated with each of its arrays, here a total of 79 arrays) 
 
