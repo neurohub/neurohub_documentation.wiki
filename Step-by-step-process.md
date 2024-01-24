@@ -11,7 +11,9 @@ The command will show the headers of the CSV file, the complete list of data fie
 
 Currently, 21 407 fields are associated with about 500K UK Biobank subjects  
 
-#### 3.` Grep` data field _41202_ 
+#### 3. Extract subjects diagnosed - main ICD10 (Data field [41202](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41202)
+
+You can extract the data using the `grep` command
 
 `xsv headers current.csv | grep 41202`
 
