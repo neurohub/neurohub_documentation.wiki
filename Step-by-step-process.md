@@ -5,12 +5,11 @@ Available at the following path `/lustre03/project/6008063/neurohub/ukbb/new/Tab
 
 #### 2. `xsv` with the option `headers`  
 
-The command will show the headers of the CSV file, the complete list of data fields available in Beluga. 
+The command will show the headers of the CSV file, the complete list of data fields with their column number. available in Beluga. 
 
 `xsv headers current.csv` 
 
-The result is the list of Data fields and their column number.
-Currently, 23 122 fields are associated with about 500K UK Biobank subjects  
+Currently, 21 407 fields are associated with about 500K UK Biobank subjects  
 
 #### 3.` Grep` data field _41202_ 
 
