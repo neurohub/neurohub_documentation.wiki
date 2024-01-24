@@ -1,3 +1,4 @@
+The ICD and IDP(imaging-derived phenotypes) information are in a big CSV table (separate from the bulk data). 
 
 #### 1. `current.csv ` file
 
