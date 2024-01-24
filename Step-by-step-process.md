@@ -21,7 +21,8 @@ Files that contain data on an individual participant are named in this fashion:
 
 `<EID>''<FIELD-ID>''<INSTANCE-ID>''<ARRAY-ID>`
 
-The outcome will be the _41202_ data field associated with the array, here a total of 79 arrays.The first column is the data field column number. 
+The outcome will be the _41202_ data field associated with the array, here a total of 79 arrays.
+(The first column is the data field column number.) 
 
 ```18503  41202-0.0
    18504  41202-0.1
