@@ -33,7 +33,8 @@ If you have questions regarding this documentation, please contact support@neuro
 
 #### 5. [Direct access to the UK Biobank data](5.0.Direct-access-to-the-UK-Biobank-data)
   1. [Available Data](5.1.Available-Data)  
-  2. [Accessing Data](5.2.Accessing-Imaging-Data)
+  2. [An example of extracting ICD codes from UK Biobank tabular data]([Section 5.2 : An example of extracting ICD codes from UK Biobank tabular data](5.2.An-example-of-extracting-ICD-codes-from-UK-Biobank-tabular-data)
+  3. [Accessing Data](5.2.Accessing-Imaging-Data)
  
 #### 6. [NeuroHub and Machine Learning](6.0.NeuroHub-and-Machine-Learning)
 
