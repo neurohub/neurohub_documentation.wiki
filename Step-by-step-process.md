@@ -20,7 +20,7 @@ You can search for the data field using the `grep` command:
 
 `xsv headers current.csv | grep 41202`
 
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">: Files that contain data on an individual participant are named in this fashion:
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> Files that contain data on an individual participant are named in this fashion:
 
 `<EID>''<FIELD-ID>''<INSTANCE-ID>''<ARRAY-ID>`
 
