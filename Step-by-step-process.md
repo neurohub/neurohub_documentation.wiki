@@ -20,7 +20,7 @@ You can search for the data field using the `grep` command:
 
 `xsv headers current.csv | grep 41202`
 
-Files that contain data on an individual participant are named in this fashion:
+**Note**: Files that contain data on an individual participant are named in this fashion:
 
 `<EID>''<FIELD-ID>''<INSTANCE-ID>''<ARRAY-ID>`
 
