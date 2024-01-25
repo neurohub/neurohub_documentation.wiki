@@ -40,7 +40,7 @@ The outcome will be the _41202_ data field associated with the array, here a tot
 ```
 #### 4. Extract the _41202_ data
 
-You can use xsv and **select** the data from the range of column associated, here column 18503 to 18582.
+You can use `xsv` and **select** the data from the range of column associated, here column 18503 to 18582.
 
 `xsv select 18503-18582 current.csv`
 
