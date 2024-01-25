@@ -14,7 +14,9 @@ Currently 21,407 data fields are associated with about 0.5 million UK Biobank su
 
 #### 3. Diagnoses - main ICD10 (Data field _[41202](https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41202)_)
 
-You can extract the data using the `grep` command
+The first question would be to know if the data field is available in our data set.
+
+You can search for the data field using the `grep` command:
 
 `xsv headers current.csv | grep 41202`
 
