@@ -2,39 +2,9 @@ The [Computational Brain Anatomy Laboratory](https://www.cobralab.ca/) at the Do
 
 The data are now available on NeuroHub for our users as part of the project NeuroHub-UK-Biobank.
 
-The rating guidelines can be found here.
-[https://github.com/CoBrALab/documentation/wiki/CIVET-Quality-Control-Guidelines](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FCoBrALab%2Fdocumentation%2Fwiki%2FCIVET-Quality-Control-Guidelines&data=05%7C01%7Cxuan.m.pham%40mcgill.ca%7C7c0e0e6b76a04908b7c008dbcf500751%7Ccd31967152e74a68afa9fcf8f89f09ea%7C0%7C0%7C638331715030232920%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=ZrDGIeMSl8C9IaddE%2BkcTtdp6KEaFz%2FAJmuRTnBNwy0%3D&reserved=0)
-[https://github.com/CoBrALab/documentation/wiki/Motion-Quality-Control-(QC)-Manual](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FCoBrALab%2Fdocumentation%2Fwiki%2FMotion-Quality-Control-(QC)-Manual&data=05%7C01%7Cxuan.m.pham%40mcgill.ca%7C7c0e0e6b76a04908b7c008dbcf500751%7Ccd31967152e74a68afa9fcf8f89f09ea%7C0%7C0%7C638331715030389133%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=xeBGsg29IdET4LTBMhqIIZ39torEhUcdR2g6rPvs1WE%3D&reserved=0)
+The rating guidelines can be found [HERE](https://github.com/CoBrALab/documentation/wiki/Motion-Quality-Control-(QC)-Manual).
 
 ### 1. Access the CIVET Manual QC (Quality Control) in [CBRAIN](https://cbrain.ca/)
-
-current manual QC DB.
-
-Mapping is
-0 - fail
-1 - marginal
-2 - pass
-
-
-
-(Note scales have been inverted and merged as needed to match above)
-
-Columns for motion in T1s
-t1w_motion_olivier
-t1w_motion_manuela
-t1w_motion_grace
-t1w_motion_daniela
-
-Columns for motion in FLAIR
-flair_motion_daniela
-flair_motion_olivier
-
-CIVET output evaluation
-civet_manuela
-civet_grace
-
-Names correspond to which individual did the QC work, there are overlapping and non-overlapping subjects.
-
 
 CIVET Manual QC data are directly available to visualize and process in CBRAIN under the project NeuroHub-UK-Biobank.
 
@@ -44,8 +14,10 @@ From the project page, select the NeuroHub-UK-Biobank, go to Files and filter by
 
 From the CIVET output files, you can select the Manual QC of your choice: 
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/25308c26-0878-4722-b79a-1439e1583fae)</kbd>
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**FILE NAME** 
+Names correspond to which individual did the QC work, there are overlapping and non-overlapping subjects.
 
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/25308c26-0878-4722-b79a-1439e1583fae)</kbd>
 
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**FILE NAME** 
