@@ -17,7 +17,7 @@ From the CIVET output files, click on `Tags` and the list of manual Civet QC wil
 From that list, select the Civet QC of your choice. 
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> **NOTE**:
-Names correspond to which individual did the QC work, there are overlapping and non-overlapping subjects.
+Names (Olivier, Grace, Manuella..) correspond to which individual did the QC work, there are overlapping and non-overlapping subjects.
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/25308c26-0878-4722-b79a-1439e1583fae)</kbd>
 
