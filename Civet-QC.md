@@ -1,8 +1,8 @@
 The [Computational Brain Anatomy Laboratory](https://www.cobralab.ca/) at the Douglas Institute has done tremendous manual Civet OUTPUT Quality Control for UK BioBank 40,000 users.
 
-The data are now available on NeuroHub to our users as part of the project NeuroHub-UK-Biobank.
+The data are now available on NeuroHub, for members of the project `NeuroHub-UK-Biobank.`
 
-The rating guidelines can be found [HERE](https://github.com/CoBrALab/documentation/wiki/Motion-Quality-Control-(QC)-Manual).
+You can find the rating guidelines [HERE](https://github.com/CoBrALab/documentation/wiki/Motion-Quality-Control-(QC)-Manual).
 
 ### 1. Access the CIVET Manual QC (Quality Control) in [CBRAIN](https://cbrain.ca/)
 
