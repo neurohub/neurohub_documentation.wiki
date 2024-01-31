@@ -19,20 +19,7 @@ Names correspond to which individual did the QC work, there are overlapping and 
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/25308c26-0878-4722-b79a-1439e1583fae)</kbd>
 
-
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">**FILE NAME** 
-
-* CIVET OUTPUTS `session 2` includes files whose names include **_ses-** and **ses2**.
-
-Currently, a total of 38,201 + 988 files = 39,189.
-
-* CIVET OUTPUTS `session 3`, currently a total of 4,532 files.
- 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231553873-c49510f5-c0c3-4a10-99d7-f978ffef4842.png)<kbd/>
-
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231554225-81880d16-5878-4754-8201-be4fa3e2e866.png)<kbd/>
-
-### 2. Query CIVET outputs with [LORIS DQT](https://ukbb.loris.ca/)
+### 2. Query CIVET outputs with [LORIS DQT](https://ukbb.loris.ca/) (**To be available soon**)
 
 CIVET outputs are now available to query with the LORIS DQT and export to NeuroHub. 
 
