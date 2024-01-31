@@ -10,7 +10,8 @@ CIVET Manual QC data are directly available to visualize and process in CBRAIN u
 
 From the project page, select the NeuroHub-UK-Biobank, go to Files and filter by type of files: _CIVET output_
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/cbfbeba0-b59a-4e70-b97a-6969c5a6339e)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/d7bc2457-0e60-485f-a97c-69fea77eb55a)
+</kbd>
 
 From the CIVET output files, you can select the Manual QC `tags` of your choice: 
 
