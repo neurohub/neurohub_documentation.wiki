@@ -23,16 +23,11 @@ Names (Olivier, Grace, Manuella..) correspond to which individual did the QC wor
 
 ### 2. Query CIVET Outputs with [LORIS DQT](https://ukbb.loris.ca/) (**Available soon**)
 
-CIVET Outputs are now available to query with the LORIS DQT and export to NeuroHub. 
-
 **Note**: currently, only `ses-2` session (drvd1) is available in the DQT to include derived data.
 
 The CIVET outputs can be found under the following category with their filename as field (collection_filename).
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/660a548d-06ac-4d18-87e4-6e33308c9527)
-</kbd>
-
-#### CIVET outputs DQT process
+#### CIVET manual QC DQT process
 
 * Log in to the [LORIS DQT](https://ukbb.loris.ca/) and Create or Load an existing query
 
@@ -40,46 +35,3 @@ The CIVET outputs can be found under the following category with their filename 
 
 * Type the category of your query: civet (_civet_outputs__0_1 _will pop out automatically)
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231826217-6a66aed7-9e40-4fa7-9b8e-0577f556b651.png)</kbd>
-
-* Click on _collection_filename_ , select **drvd1** and the instances from the file collection you are interested in:
-
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/8def29d9-017d-4dcc-874f-fcb577632d5b)</kbd>
-
-* Define filter(s) and add rule(s)
-
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231829746-773ad33a-608d-4420-bf27-9751a26c090e.png)</kbd>
-
-* Run Query
-
-Click on _Run Query_ and select your preference as **Cross-sectional** or **Longitudinal**
-
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231830398-95b2289e-c27d-4432-89da-a67a468486fe.png)</kbd>
-
-The results will show up as below:
-
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/5fb3d61a-0b23-4cec-ac91-c765b075a1bb)</kbd>
-
-* Export the Query
-
-Once the query is complete, you can download the results in a CSV table or export the results to CBRAIN with the API (refer to [Example#3 Export Data to Neurohub](2.4.LORIS-Data-Query-Tool-(DQT)#example-3-export-data-to-neurohub)).
-Please choose to export as **Civet outputs**.
-
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/ba37789f-4804-4362-a927-04f7bf223ae4)</kbd>
-
-The CIVET outputs CBRAIN List of files will be created instantaneously:
- 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/84156f77-cee7-43bf-91c0-386e5be72f3f)
-</kbd>
-
-**NOTE**: The CBRAIN file list created will be automatically saved in your default private project. If preferred, you have the option to move it to any other of your project.
-
-* To view the CIVET outputs file, please click on the Id file link:
-
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/58e70294-3951-4d0f-b0b1-42d0128e164e)</kbd>
-
-* You can visualize directly the CIVET outputs on the browser by changing the view and selecting _Surface viewer_:
-
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231847622-99960eb3-4d07-4652-9b4b-bd799b6a1da6.png)</kbd>
-
-<kbd>![image](https://user-images.githubusercontent.com/115739667/231847903-3821b916-f1ae-4bbe-8fc0-ecd1dd5aad41.png)</kbd>
