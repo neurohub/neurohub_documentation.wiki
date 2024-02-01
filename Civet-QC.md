@@ -1,4 +1,4 @@
-The [Computational Brain Anatomy Laboratory](https://www.cobralab.ca/) at the Douglas Institute has done tremendous manual Civet Output Quality Control for UK BioBank 40,000 users.
+The [Computational Brain Anatomy Laboratory](https://www.cobralab.ca/) at the Douglas Institute has done tremendous manual Civet Output QC (Quality Control) for UK BioBank 40,000 users.
 
 The data are now available on NeuroHub, for members of the project `NeuroHub-UK-Biobank.`
 
