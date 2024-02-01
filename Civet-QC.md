@@ -2,7 +2,7 @@ The [Computational Brain Anatomy Laboratory](https://www.cobralab.ca/) at the Do
 
 The data are now available on NeuroHub, for members of the project `NeuroHub-UK-Biobank.`
 
-You can find the rating guidelines [HERE](https://github.com/CoBrALab/documentation/wiki/Motion-Quality-Control-(QC)-Manual).
+The [Computational Brain Anatomy Laboratory](https://www.cobralab.ca/) provided the rating guidelines, available [HERE](https://github.com/CoBrALab/documentation/wiki/Motion-Quality-Control-(QC)-Manual).
 
 ### 1. Access the CIVET Manual QC (Quality Control) in [CBRAIN](https://cbrain.ca/)
 
