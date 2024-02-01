@@ -1,4 +1,4 @@
-The [Computational Brain Anatomy Laboratory](https://www.cobralab.ca/) at the Douglas Institute has done tremendous manual Civet Output QC (Quality Control) for UK BioBank 40,000 users.
+The [Computational Brain Anatomy Laboratory](https://www.cobralab.ca/) at the Douglas Institute has done tremendous manual CIVET Output QC (Quality Control) for UK BioBank 40,000 users.
 
 The data are now available on NeuroHub, for members of the project `NeuroHub-UK-Biobank.`
 
@@ -6,24 +6,24 @@ The [Computational Brain Anatomy Laboratory](https://www.cobralab.ca/) provided 
 
 ### 1. Access the CIVET Manual QC (Quality Control) in [CBRAIN](https://cbrain.ca/)
 
-CIVET Manual QC data are directly available to visualize and process in CBRAIN under the project NeuroHub-UK-Biobank.
+CIVET Manual QC data are directly available to visualize and process in CBRAIN under the project `NeuroHub-UK-Biobank`.
 
 From the project page, select the NeuroHub-UK-Biobank, go to Files and filter by type of files: _CIVET output_
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/d7bc2457-0e60-485f-a97c-69fea77eb55a)
 </kbd>
 
-From the CIVET output files, click on `Tags` and the list of manual Civet QC will drop down.
-From that list, select the Civet QC of your choice. 
+From the CIVET output files, click on `Tags` and the list of manual CIVET QC will drop down.
+From that list, select the CIVET QC of your choice. 
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> **NOTE**:
 Names (Olivier, Grace, Manuella..) correspond to which individual did the QC work, there are overlapping and non-overlapping subjects.
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/25308c26-0878-4722-b79a-1439e1583fae)</kbd>
 
-### 2. Query CIVET outputs with [LORIS DQT](https://ukbb.loris.ca/) (**To be available soon**)
+### 2. Query CIVET Outputs with [LORIS DQT](https://ukbb.loris.ca/) (**Available soon**)
 
-CIVET outputs are now available to query with the LORIS DQT and export to NeuroHub. 
+CIVET Outputs are now available to query with the LORIS DQT and export to NeuroHub. 
 
 **Note**: currently, only `ses-2` session (drvd1) is available in the DQT to include derived data.
 
