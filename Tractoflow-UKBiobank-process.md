@@ -32,12 +32,12 @@ Within this directory, there are 2 folders with TractoFlow outputs:
 
 Completed archives typically contain between 150-200 participant outputs. 
 
-`tractoflow_out` contains the initial processing of the majority of the subjects available for the first imaging time point
+### `tractoflow_out` contains the initial processing of the majority of the subjects available for the first imaging time point
 (`ses-2`). However, some of these archived outputs are incomplete. Typically, if they are incomplete they are only missing the tractography. This is typically from a timeout due to slow performance from the single threaded PFT Tracking implemented by scilpy.
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> Newly completed subjects will be added and archived as completed.
 
-`tractoflow_creating` contains a large batch of the attempted and incomplete `ses-2` participants as well as participants that were not
+### `tractoflow_creating` contains a large batch of the attempted and incomplete `ses-2` participants as well as participants that were not
 completed as part of the first attempt.
 
 Additionally, this is where all the completed `ses-3` archives are stored. More will be added as data are released.
