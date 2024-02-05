@@ -12,7 +12,7 @@ These files contain anatomical MRI scans of UK Biobank after processing with in-
 
 #### Processing steps for the T1w scan include:
 
-1. nonuniformity correction using N4
+1. nonuniformity correction using `N4`
 
 2. linear intensity normalization using histogram to match `MNI-ICBM152 2009c `intensity ranges
 
