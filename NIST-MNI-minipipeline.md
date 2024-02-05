@@ -4,7 +4,7 @@
 
 
 The modalities of `out/sub-<id>/ses-2/tal/tal_sub-<id>_ses-2_<modality>.mnc` are:
-* t1w
+* T1w
 * flair
 * brain
 
