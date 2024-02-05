@@ -1,6 +1,7 @@
 # TractoFlow - UKBB Documentation
 
 The full documentation is available on the README file on Beluga.
+Credit author: Brent McPherson
 
 ## Technical Details
 
