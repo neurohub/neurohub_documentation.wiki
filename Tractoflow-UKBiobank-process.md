@@ -37,7 +37,7 @@ Completed archives typically contain between 150-200 participant outputs.
 Contains the initial processing of the majority of the subjects available for the first imaging time point
 (`ses-2`). However, some of these archived outputs are incomplete. Typically, if they are incomplete they are only missing the tractography. This is typically from a timeout due to slow performance from the single threaded PFT Tracking implemented by scilpy.
 
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> Newly completed subjects will be added and archived as completed.
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> _Newly completed subjects will be added and archived as completed._
 
 #### `tractoflow_creating` 
 
