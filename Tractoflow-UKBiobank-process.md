@@ -1,9 +1,6 @@
 # TractoFlow - UKBB Documentation
 
----
-author: Brent McPherson
-date: 2024-01-24
----
+The full documentation is available on the README file on Beluga.
 
 ## Technical Details
 
@@ -14,56 +11,37 @@ date: 2024-01-24
 
 ## Introduction
 
-TractoFlow [Theaud et al.,
-(2020)](https://doi.org/10.1016/j.neuroimage.2020.116889) is a
-preprocessing workflow for diffusion MRI data (dMRI). It performs a
-sequence of noise removal and correction steps that prepare dMRI data
-(and a required T1w image) for further analysis. Additionally, it
-performs a standard sequence of common models and stores the most
-commonly used derivatives.
+TractoFlow performs a sequence of noise removal and correction steps that prepare dMRI data (and a required T1w image) for further analysis. Additionally, it performs a standard sequence of common models and stores the most commonly used derivatives.
 
-The processing steps are performed on both the dMRI and structural MRI
-(sMRI; T1w) images. The T1w images are used for registration and to
+The processing steps are performed on both the dMRI and structural MRI (sMRI; T1w) images. The T1w images are used for registration and to
 improve the quality of the default tractography.
 
-Data are available for the first 2 imaging time points (`ses-2` and
-`ses-3`), with the majority of participants with complete inputs
-available in the `.squashfs` archives.
+Data are available for the first 2 imaging time points (`ses-2` and `ses-3`), with the majority of participants with complete inputs available in the `.squashfs` archives.
 
 Processing for `ses-3` will continue as more data is made available
 through the project.
 
-## Organization on Beluga
+## File structure on Beluga
 
 TractoFlow data is currently archived in the NeuroHub UKBB directory:
-    `/lustre03/project6008063/neurohub/ukbb/new/Derived`
 
-Within this directory there are 2 folders with TractoFlow outputs:
+`/lustre03/project6008063/neurohub/ukbb/new/Derived`
+
+Within this directory, there are 2 folders with TractoFlow outputs:
 `tractoflow_out` and `tractoflow_creating`.
 
-Completed archives typically contain between 150-200 participant
-outputs. A consolidation effort to standardize and store participant
+Completed archives typically contain between 150-200 participant outputs. A consolidation effort to standardize and store participant
 outputs in a sequential order may be attempted at a later date.
 
-`tractoflow_out` contains the initial processing of the majority of
-the subjects available for the first imaging time point
-(`ses-2`). However, some of these archived outputs are
-incomplete. Typically, if they are incomplete they are only missing
-the tractography. This is typically from a timeout due to slow
-performance from the single threaded PFT Tracking implemented by
-scilpy.
+`tractoflow_out` contains the initial processing of the majority of the subjects available for the first imaging time point
+(`ses-2`). However, some of these archived outputs are incomplete. Typically, if they are incomplete they are only missing the tractography. This is typically from a timeout due to slow performance from the single threaded PFT Tracking implemented by scilpy.
 
-Attempts to complete the incomplete archives are attempted. However,
-these additions are slow due to the number of issues that may cause a
-participant to be incomplete. Newly completed subjects will be added and
-archived as completed.
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> Newly completed subjects will be added and archived as completed.
 
-`tractoflow_creating` contains a large batch of the attempted and
-incomplete `ses-2` participants as well as participants that were not
+`tractoflow_creating` contains a large batch of the attempted and incomplete `ses-2` participants as well as participants that were not
 completed as part of the first attempt.
 
-Additionally, this is where all the completed `ses-3` archives are
-stored. More will be added as data are released.
+Additionally, this is where all the completed `ses-3` archives are stored. More will be added as data are released.
 
 ## Example of data available per archived subject
 
