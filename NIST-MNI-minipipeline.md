@@ -2,11 +2,15 @@
 
 ## Contents of this directory
 
-`out/sub-<id>/ses-2/tal/tal_sub-<id>_ses-2_<modality>.mnc` where modality is t1w, flair and brain.
+
+The modalities of `out/sub-<id>/ses-2/tal/tal_sub-<id>_ses-2_<modality>.mnc` are:
+* t1w
+* flair
+* brain
 
 These files contain anatomical MRI scans of UK Biobank after processing with in-house tools, based on` minc-toolkit-v2 `version 1.9.17
 
-Processing steps for the T1w scan include:
+#### Processing steps for the T1w scan include:
 
 1. nonuniformity correction using N4
 
@@ -22,7 +26,9 @@ Processing steps for the T1w scan include:
 
 7. second linear intensity normalization
 
-FLAIR scans were linearly (rigid body) co-registered with T1w scans and warped using the concatenated transform of FLAIR and T1w
+#### FLAIR scans
+
+They were linearly (rigid body) co-registered with T1w scans and warped using the concatenated transform of FLAIR and T1w
 
 There are also .xfm files:
 out/sub-<id>/ses-2/tal/tal_xfm_sub-<id>_ses-2.xfm - describes linear (9 paramter) transformation from native to MNI-ICBM152 2009c space for T1w scans
