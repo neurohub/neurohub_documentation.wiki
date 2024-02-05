@@ -30,7 +30,7 @@ These files contain anatomical MRI scans of UK Biobank after processing with in-
 
 They were linearly (rigid body) co-registered with T1w scans and warped using the concatenated transform of FLAIR and T1w
 
-There are also .xfm files:
-out/sub-<id>/ses-2/tal/tal_xfm_sub-<id>_ses-2.xfm - describes linear (9 paramter) transformation from native to MNI-ICBM152 2009c space for T1w scans
+There are also `.xfm `files:
+`out/sub-<id>/ses-2/tal/tal_xfm_sub-<id>_ses-2.xfm `- describes linear (9 parameter) transformation from native to MNI-ICBM152 2009c space for T1w scans
 
-out/sub-<id>/ses-2/tal/tal_sub-<id>_ses-2_brain.mnc - was produced using in-house brain segmentation tool (deep learning based) from out/sub-<id>/ses-2/tal/tal_sub-<id>_ses-2_t1w.mnc
+`out/sub-<id>/ses-2/tal/tal_sub-<id>_ses-2_brain.mnc `- was produced using an in-house brain segmentation tool (deep learning based) from `out/sub-<id>/ses-2/tal/tal_sub-<id>_ses-2_t1w.mnc`
