@@ -23,15 +23,14 @@ through the project.
 
 ## File structure on Beluga
 
-TractoFlow data is currently archived in the NeuroHub UKBB directory:
+TractoFlow data is currently archived at the following path:
 
 `/lustre03/project6008063/neurohub/ukbb/new/Derived`
 
 Within this directory, there are 2 folders with TractoFlow outputs:
 `tractoflow_out` and `tractoflow_creating`.
 
-Completed archives typically contain between 150-200 participant outputs. A consolidation effort to standardize and store participant
-outputs in a sequential order may be attempted at a later date.
+Completed archives typically contain between 150-200 participant outputs. 
 
 `tractoflow_out` contains the initial processing of the majority of the subjects available for the first imaging time point
 (`ses-2`). However, some of these archived outputs are incomplete. Typically, if they are incomplete they are only missing the tractography. This is typically from a timeout due to slow performance from the single threaded PFT Tracking implemented by scilpy.
