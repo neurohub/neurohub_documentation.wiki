@@ -1,6 +1,6 @@
-# T1w and FLAIR scans processed by NIST-MNI minipipeline
+## T1w and FLAIR scans processed by NIST-MNI minipipeline
 
-## Contents of this directory
+### Contents of this directory
 
 
 The modalities of `out/sub-<id>/ses-2/tal/tal_sub-<id>_ses-2_<modality>.mnc` are:
