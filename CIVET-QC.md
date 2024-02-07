@@ -33,5 +33,5 @@ The CIVET outputs can be found under the following category with their filename 
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231824725-77a73988-5eb2-45ed-ac1b-9b895aa4a8ae.png)</kbd>
 
-* Type the category of your query: civet (_civet_outputs__0_1 _will pop out automatically)
+* Type the category of your query: **TO BE AVAILABLE SOON**
 
