@@ -1,11 +1,12 @@
 # TractoFlow - UKBB Documentation
 
-The full documentation written by Brent McPherson, is available on Beluga at the following path:
+The full documentation provided by Brent McPherson, is available on Beluga at the following path:
 
 `/lustre03/project/6008063/neurohub/ukbb/new/Derived/TractoFlow_README.md`
 
 ## Technical Details
 
+- Developer: Brent McPherson
 - TractoFlow Version: v2.2.1
 - GitHub of processing notes:
   [github](https://github.com/neurodatascience/tractoflow_UKBB)
