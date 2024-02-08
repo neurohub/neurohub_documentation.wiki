@@ -1,6 +1,6 @@
 # TractoFlow - UKBB Documentation
 
-The full documentation provided by Brent McPherson is available on Beluga at the following path:
+The full documentation provided by Brent McPherson, is available on Beluga at the following path:
 
 `/lustre03/project/6008063/neurohub/ukbb/new/Derived/TractoFlow_README.md`
 
