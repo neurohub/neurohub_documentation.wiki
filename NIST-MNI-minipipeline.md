@@ -1,7 +1,8 @@
-## T1w and FLAIR scans processed by NIST-MNI minipipeline
+## T1w and FLAIR scans processed by NIST (Neuro Imaging and Surgical Technologies) -MNI mini pipeline
 
 ### Contents of this directory
 
+The documentation was provided by Vladimir S. FONOV, research associate at [NIST](https://nist.mni.mcgill.ca/).
 
 The modalities of `out/sub-<id>/ses-2/tal/tal_sub-<id>_ses-2_<modality>.mnc` are:
 * T1w
