@@ -20,7 +20,7 @@ If you have questions regarding this documentation, please contact support@neuro
   4. [LORIS Data Query Tool (DQT)](2.4.LORIS-Data-Query-Tool-(DQT))
   5. [Jupyter Notebooks in NeuroHub](2.5.Jupyter-Notebooks)
   6. [Messaging in NeuroHub](2.6.Messaging-in-NeuroHub)
-  7. [Accessing the Canadian Open Neuroscience Platform (CONP) datasets](2.7.Accessing-the-Canadian-Open-Neuroscience-Platform-(CONP)-datasets)
+  7. [Accessing the Canadian Open Neuroscience Platform (CONP) datasets](2.7.Accessing-the-Canadian-Open-Neuroscience-Platform-(CONP)datasets)
   8. [Accessing the HCP (Human Connectome Project) datasets](2.8.Accessing-the-HCP-(Human-Connectome-Project)-datasets)
   9. [Accessing the UK Biobank dataset](2.9.Accessing-the-UK-Biobank-dataset)
  10. [Accessing the ABCD dataset](2.10.Accessing-the-ABCD-dataset)
