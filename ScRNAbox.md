@@ -14,4 +14,5 @@ For this example, we used the tutorial available on the [ScrNabox](https://neuro
 
 * Select your FASTQ Collection file(s).
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/0796c5a4-444e-44ab-bbd8-33e046600ece)</kbd>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/e55b737f-b92c-4d14-850f-ddf3f6237486)
+</kbd>
