@@ -8,7 +8,7 @@ For this example, we used the tutorial available on the [ScrNabox](https://neuro
 
 * For more information about [Downloading the midbrain dataset](https://neurobioinfo.github.io/scrnabox/site/midbrain_download/), please visit their documentation.
 
-## Launch Cellranger count task
+## Launch ScRNAbox task
 
 * File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection and follow the [FASTQ file naming convention](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/fastq-input).
 
