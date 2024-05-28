@@ -10,7 +10,7 @@ For this example, we used the tutorial available on the [ScrNabox](https://neuro
 
 ## Launch ScRNAbox task
 
-### File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection and follow the [FASTQ file naming convention](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/fastq-input).
+File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection and follow the [FASTQ file naming convention](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/fastq-input).
 
 ### Select your FASTQ Collection file(s).
 
