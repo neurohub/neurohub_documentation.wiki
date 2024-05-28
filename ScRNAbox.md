@@ -36,3 +36,7 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/c513949a-2eef-43b6-97fe-4e420fe36a51)
 <kbd/>
+
+* Task parameters setting
+
+For the purpose of this exercise, we will go through steps 1-2 
