@@ -14,7 +14,7 @@ File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia
 
 ### Select your FASTQ Collection file(s).
 
-From the_ Files_ tab, select the required file(s) and click _launch_.
+From the _Files_ tab, select the required file(s) and click _launch_.
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/490db55e-2a53-4d0f-b9f6-6a2a44420bbc)
 </kbd>
