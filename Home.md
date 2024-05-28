@@ -28,6 +28,7 @@ If you have questions regarding this documentation, please contact support@neuro
 #### 3. [Examples](3.0.Examples)
   1. [Analyses of structural data](3.1.Example-1-(Analyses-of-structural-data))
   2. [[Cellranger Count]]
+  2.1 [[ScRNAbox]]
   3. [[BraTSPipeline]] 
 
 #### 4. [Supplementary Information](4.0.Supplementary-Information)
