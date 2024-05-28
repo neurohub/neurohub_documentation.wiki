@@ -27,3 +27,11 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/70b012c7-092b-44d9-9df9-602f47a900b4)
 </kbd>
+
+* Task parameters setting
+
+1. Choose the data provider where you want to save your results (for example MainStore)
+2. Choose your project
+3. Set up your Task parameters 
+
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/ace6f722-202b-4d7d-b49c-70daec6e810e)<kbd/>
