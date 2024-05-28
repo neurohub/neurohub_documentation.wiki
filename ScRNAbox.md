@@ -14,6 +14,7 @@ For this example, we used the tutorial available on the [ScrNabox](https://neuro
 
 * Select your FASTQ Collection file(s).
 
-From the File tab, select the required file(s) and click _launch_.
+From the_ Files_ tab, select the required file(s) and click _launch_.
+
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/490db55e-2a53-4d0f-b9f6-6a2a44420bbc)
 </kbd>
