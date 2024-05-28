@@ -50,5 +50,8 @@ Notes:
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/36c802b4-9b18-4a11-9b26-59e1288c9ad0)<kbd/>
 
+* Step 2
+
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/ac0a4b14-c79f-4567-8e87-2cedc01481da)<kbd/>
 
 
