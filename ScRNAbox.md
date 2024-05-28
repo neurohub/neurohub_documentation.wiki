@@ -19,9 +19,9 @@ From the _Files_ tab, select the required file(s) and click _launch_.
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/490db55e-2a53-4d0f-b9f6-6a2a44420bbc)
 </kbd>
 
-###  From the select launch box
+### Select tool
 
-Select the **tool**, **execution server** and the version then **Launch scRNABbox count**
+From the tool box, select the **tool**, **execution server** and the version then **Launch scRNABbox count**
 
 If you want to run a quick run test, we recommend selecting Converter-1 or Converter-2.
 
