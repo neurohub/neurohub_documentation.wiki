@@ -18,3 +18,12 @@ From the_ Files_ tab, select the required file(s) and click _launch_.
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/490db55e-2a53-4d0f-b9f6-6a2a44420bbc)
 </kbd>
+
+* From the select launch box
+
+Select the **tool**, **execution server** and the version then **Launch cellranger count**
+
+If you want to run a quick run test, we recommend selecting Converter-1 or Converter-2.
+
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/70b012c7-092b-44d9-9df9-602f47a900b4)
+</kbd>
