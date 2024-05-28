@@ -48,7 +48,7 @@ Notes:
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/969d7b99-35e0-46ef-9f90-e25d0f0e546c)<kbd/>
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/ca86190d-3206-4ad8-88aa-9898468c3d03)<kbd/>
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/36c802b4-9b18-4a11-9b26-59e1288c9ad0)<kbd/>
 
 
 
