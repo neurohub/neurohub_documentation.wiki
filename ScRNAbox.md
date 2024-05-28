@@ -21,7 +21,7 @@ From the_ Files_ tab, select the required file(s) and click _launch_.
 
 * From the select launch box
 
-Select the **tool**, **execution server** and the version then **Launch cellranger count**
+Select the **tool**, **execution server** and the version then **Launch scRNABbox count**
 
 If you want to run a quick run test, we recommend selecting Converter-1 or Converter-2.
 
