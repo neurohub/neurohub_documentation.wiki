@@ -1,0 +1,13 @@
+ScRNAbox is a single-cell RNA sequencing (scRNAseq) pipeline specifically designed for analyzing data under a High-Performance Computing (HPC) systems using the [Slurm Workload Manager](https://slurm.schedmd.com/). The scRNAbox pipeline leverages the Seurat v4 framework and incorporates eight analytical steps into a comprehensive scRNAseq analysis that provides the foundation for further investigations. The eight analytical steps are outlined below.
+
+More information can be found on the [ScrNabox tool page](https://neurobioinfo.github.io/scrnabox/site/).
+
+For this example, we used the tutorial available on the [ScrNabox](https://neurobioinfo.github.io/scrnabox/site/Dataset1/). It illustrates the steps taken to analyze the midbrain dataset ([Smajic et al. 2022](https://academic.oup.com/brain/article/145/3/964/6469020)) that was presented in the [pre-print manuscript](https://www.biorxiv.org/content/10.1101/2023.11.13.566851v1). This dataset describes single-nuclei transcriptomes from the post-mortem midbrains of five individuals with Parkinson’s disease (PD) and six controls sequenced separately.
+
+To create your project and upload your files, please follow step 1 and 2 from the [Cell Ranger Count](https://github.com/neurohub/neurohub_documentation/wiki/Cellranger-Count) illustrated in the previous section.
+
+## Launch Cellranger count task
+
+* File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection and follow the [FASTQ file naming convention](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/fastq-input).
+
+* Select your FASTQ Collection file(s).
