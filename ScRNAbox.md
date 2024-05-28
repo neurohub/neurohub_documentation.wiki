@@ -4,7 +4,7 @@ More information can be found on the [ScrNabox tool page](https://neurobioinfo.g
 
 For this example, we used the tutorial available on the [ScrNabox](https://neurobioinfo.github.io/scrnabox/site/Dataset1/). It illustrates the steps taken to analyze the midbrain dataset ([Smajic et al. 2022](https://academic.oup.com/brain/article/145/3/964/6469020)) that was presented in the [pre-print manuscript](https://www.biorxiv.org/content/10.1101/2023.11.13.566851v1). This dataset describes single-nuclei transcriptomes from the post-mortem midbrains of five individuals with Parkinson’s disease (PD) and six controls sequenced separately.
 
-* To create your project and upload your files, please follow step 1 and 2 from the [Cell Ranger Count](https://github.com/neurohub/neurohub_documentation/wiki/Cellranger-Count) illustrated in the previous section.
+* To create your project and upload your files, please follow steps 1 and 2 from the [Cell Ranger Count](https://github.com/neurohub/neurohub_documentation/wiki/Cellranger-Count) illustrated in the previous section.
 
 * For more information about [Downloading the midbrain dataset](https://neurobioinfo.github.io/scrnabox/site/midbrain_download/), please visit their documentation.
 
@@ -14,5 +14,6 @@ For this example, we used the tutorial available on the [ScrNabox](https://neuro
 
 * Select your FASTQ Collection file(s).
 
-<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/3795f136-ca56-47b6-a10b-bbd783eca5eb)
+From the File tab, select the required file(s) and click _launch_.
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/490db55e-2a53-4d0f-b9f6-6a2a44420bbc)
 </kbd>
