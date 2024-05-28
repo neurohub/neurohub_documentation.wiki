@@ -10,16 +10,16 @@ For this example, we used the tutorial available on the [ScrNabox](https://neuro
 
 ## Launch ScRNAbox task
 
-* File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection and follow the [FASTQ file naming convention](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/fastq-input).
+### File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection and follow the [FASTQ file naming convention](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/fastq-input).
 
-* Select your FASTQ Collection file(s).
+### Select your FASTQ Collection file(s).
 
 From the_ Files_ tab, select the required file(s) and click _launch_.
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/490db55e-2a53-4d0f-b9f6-6a2a44420bbc)
 </kbd>
 
-* From the select launch box
+###  From the select launch box
 
 Select the **tool**, **execution server** and the version then **Launch scRNABbox count**
 
@@ -28,7 +28,7 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/70b012c7-092b-44d9-9df9-602f47a900b4)
 </kbd>
 
-* Task control setting
+###  Task control setting
 
 1. Choose the data provider where you want to save your results (for example MainStore)
 2. Choose your project
@@ -37,9 +37,10 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/c513949a-2eef-43b6-97fe-4e420fe36a51)
 <kbd/>
 
-* Task parameters setting
+###  Task parameters setting
 
 **Notes:**
+
 * For this exercise, we will go through steps 1-2
 * The task parameters value follows the [ScrNabox github page](https://neurobioinfo.github.io/scrnabox/site/Dataset1/)tutorial
 * every option marked with a red asterisk is mandatory.
@@ -47,6 +48,7 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/e99f983f-9fce-4c28-a48c-24c3396c6f10)</kbd>
 
 * Step 1
+
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/969d7b99-35e0-46ef-9f90-e25d0f0e546c)<kbd/>
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/36c802b4-9b18-4a11-9b26-59e1288c9ad0)<kbd/>
