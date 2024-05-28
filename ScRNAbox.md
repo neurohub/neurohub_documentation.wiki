@@ -19,7 +19,7 @@ From the _Files_ tab, select the required file(s) and click _launch_.
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/490db55e-2a53-4d0f-b9f6-6a2a44420bbc)
 </kbd>
 
-### Select tool
+### Tool selection
 
 From the tool box, select the **tool**, **execution server** and the version then **Launch scRNABbox count**
 
