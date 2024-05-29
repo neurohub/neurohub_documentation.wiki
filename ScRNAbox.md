@@ -2,7 +2,7 @@ ScRNAbox is a single-cell RNA sequencing (scRNAseq) pipeline specifically design
 
 More information can be found on the [ScrNabox tool page](https://neurobioinfo.github.io/scrnabox/site/).
 
-For this example, we used the tutorial available on the [ScrNabox](https://neurobioinfo.github.io/scrnabox/site/Dataset1/). It illustrates the steps taken to analyze the midbrain dataset ([Smajic et al. 2022](https://academic.oup.com/brain/article/145/3/964/6469020)) that was presented in the [pre-print manuscript](https://www.biorxiv.org/content/10.1101/2023.11.13.566851v1). This dataset describes single-nuclei transcriptomes from the post-mortem midbrains of five individuals with Parkinson’s disease (PD) and six controls sequenced separately.
+For this example, we used the tutorial available on the [ScrNabox](https://neurobioinfo.github.io/scrnabox/site/Dataset1/) page. It illustrates the steps taken to analyze the midbrain dataset ([Smajic et al. 2022](https://academic.oup.com/brain/article/145/3/964/6469020)) that was presented in the [pre-print manuscript](https://www.biorxiv.org/content/10.1101/2023.11.13.566851v1). This dataset describes single-nuclei transcriptomes from the post-mortem midbrains of five individuals with Parkinson’s disease (PD) and six controls sequenced separately.
 
 * To create your project and upload your files, please follow steps 1 and 2 from the [Cell Ranger Count](https://github.com/neurohub/neurohub_documentation/wiki/Cellranger-Count) illustrated in the previous section.
 
