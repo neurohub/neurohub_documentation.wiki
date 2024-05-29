@@ -59,14 +59,24 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 
 ## Task results
 
-* click on **Tasks** to monitor the status of your task(s)
+* Click on **Tasks** to monitor the status of your task(s)
 
 * Once your task is completed (or failed), you will get a new notification
-
-* Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/f4691e3c-9d2d-43de-8862-9a77b26711c7)
 </kbd>
 
+* Click on the task to get the results
+
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/34ddfb69-3f41-42a5-b378-0e0d5c72b16f)</kbd>
+
 * Click on the Output files to view your results
+
+You can go deeper into the files by clicking on Expand
+
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/36c370ff-aa25-4733-93a1-953cbebf3fca)</kbd>
+
+<kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/6dac18f0-528b-4383-ac4b-2d0b1e2fce25)</kbd>
+
+
 
