@@ -72,7 +72,7 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 
 * Click on the Output files to view your results
 
-You can go deeper into the files by clicking on Expand
+You can go deeper into the files by clicking on _Expand_
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/36c370ff-aa25-4733-93a1-953cbebf3fca)</kbd>
 
