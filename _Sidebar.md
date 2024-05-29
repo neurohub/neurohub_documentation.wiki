@@ -19,7 +19,8 @@
 #### 3. [Examples](3.0.Examples)
   1. [Analyses of structural data](3.1.Example-1-(Analyses-of-structural-data))
   2. [[Cellranger Count]]
-  3. [[BraTSPipeline]] 
+  3. [[scrNAbox]]
+  4. [[BraTSPipeline]] 
 
 #### 4. [Supplementary Information](4.0.Supplementary-Information)
 
