@@ -43,7 +43,7 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 
 * For this exercise, we will go through steps 1-2
 * The task parameters values follow the [scRNAbox github page](https://neurobioinfo.github.io/scrnabox/site/Dataset1/) tutorial
-* Every option marked with a red asterisk is mandatory.
+* Every option marked with a red asterisk is mandatory
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/e99f983f-9fce-4c28-a48c-24c3396c6f10)</kbd>
 
