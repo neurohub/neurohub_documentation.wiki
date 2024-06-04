@@ -1,14 +1,14 @@
 ScRNAbox is a single-cell RNA sequencing (scRNAseq) pipeline specifically designed for analyzing data under a High-Performance Computing (HPC) systems using the [Slurm Workload Manager](https://slurm.schedmd.com/). The scRNAbox pipeline leverages the Seurat v4 framework and incorporates eight analytical steps into a comprehensive scRNAseq analysis that provides the foundation for further investigations. 
 
-More information can be found on the [ScrNabox tool page](https://neurobioinfo.github.io/scrnabox/site/).
+More information can be found on the [scRNAbox tool page](https://neurobioinfo.github.io/scrnabox/site/).
 
-For this example, we used the tutorial available on the [ScrNabox](https://neurobioinfo.github.io/scrnabox/site/Dataset1/) page. It illustrates the steps taken to analyze the midbrain dataset ([Smajic et al. 2022](https://academic.oup.com/brain/article/145/3/964/6469020)) that was presented in their [pre-print manuscript](https://www.biorxiv.org/content/10.1101/2023.11.13.566851v1). This dataset describes single-nuclei transcriptomes from the post-mortem midbrains of five individuals with Parkinson’s disease (PD) and six controls sequenced separately.
+For this example, we used the tutorial available on the [scRNAbox](https://neurobioinfo.github.io/scrnabox/site/Dataset1/) page. It illustrates the steps taken to analyze the midbrain dataset ([Smajic et al. 2022](https://academic.oup.com/brain/article/145/3/964/6469020)) that was presented in their [pre-print manuscript](https://www.biorxiv.org/content/10.1101/2023.11.13.566851v1). This dataset describes single-nuclei transcriptomes from the post-mortem midbrains of five individuals with Parkinson’s disease (PD) and six controls sequenced separately.
 
-* To create your project and upload your files, please follow steps 1 and 2 from the [Cell Ranger Count](https://github.com/neurohub/neurohub_documentation/wiki/Cellranger-Count) available in the previous section.
+* To create your project and upload your files, please follow steps 1 and 2 from [Cellranger Count](https://github.com/neurohub/neurohub_documentation/wiki/Cellranger-Count) available in the previous section.
 
-* For more information about [Downloading the midbrain dataset](https://neurobioinfo.github.io/scrnabox/site/midbrain_download/), please visit their documentation.
+* For more information about [downloading the midbrain dataset](https://neurobioinfo.github.io/scrnabox/site/midbrain_download/), please visit their documentation.
 
-## Launch ScRNAbox task
+## Launch scRNAbox task
 
 File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection and follow the [FASTQ file naming convention](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/fastq-input).
 
@@ -21,7 +21,7 @@ From the _Files_ tab, select the required file(s) and click _launch_.
 
 ### Tool selection
 
-From the tool box, select the **tool**, **execution server** and the version then **Launch scRNABbox count**
+From the tool box, select the **tool**, **execution server** and the version then **Launch scRNAbox count**
 
 If you want to run a quick run test, we recommend selecting Converter-1 or Converter-2.
 
@@ -42,7 +42,7 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 **Notes:**
 
 * For this exercise, we will go through steps 1-2
-* The task parameters values follow the [ScrNabox github page](https://neurobioinfo.github.io/scrnabox/site/Dataset1/) tutorial
+* The task parameters values follow the [scRNAbox github page](https://neurobioinfo.github.io/scrnabox/site/Dataset1/) tutorial
 * Every option marked with a red asterisk is mandatory.
 
 <kbd>![image](https://github.com/neurohub/neurohub_documentation/assets/115739667/e99f983f-9fce-4c28-a48c-24c3396c6f10)</kbd>
