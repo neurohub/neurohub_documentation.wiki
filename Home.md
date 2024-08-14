@@ -24,7 +24,7 @@ If you have questions regarding this documentation, please contact support@neuro
   8. [Accessing the HCP (Human Connectome Project) datasets](2.8.Accessing-the-HCP-(Human-Connectome-Project)-datasets)
   9. [Accessing the UK Biobank dataset](2.9.Accessing-the-UK-Biobank-dataset)
  10. [Accessing the ABCD dataset](2.10.Accessing-the-ABCD-dataset)
- 11. [Accessing the OPENNEURO dataset](2.11.Accessing-the-OPENNEURO-dataset)
+ 11. [Accessing the OpenNeuro dataset](2.11.Accessing-the-OpenNeuro-dataset)
 
 #### 3. [Examples](3.0.Examples)
   1. [Analyses of structural data](3.1.Example-1-(Analyses-of-structural-data))
