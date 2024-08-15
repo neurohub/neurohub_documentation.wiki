@@ -1,4 +1,4 @@
-There are cases where you will try to integrate a dataset but you get the following message: 
+There are cases where you will try to integrate a dataset that is not available yet:
 
 <kbd>![image](https://github.com/user-attachments/assets/ada17e78-5190-4503-be87-ae64574c9a61)</kbd>
 
