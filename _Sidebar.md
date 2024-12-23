@@ -29,6 +29,7 @@
   1. [Available Data](5.1.Available-Data) 
   2. [An example of extracting ICD codes from UK Biobank tabular data](5.2.An-example-of-extracting-ICD-codes-from-UK-Biobank-tabular-data)  
   3. [Accessing Imaging Data](5.3.Accessing-Imaging-Data)
+  4. [Processing Data directly on Beluga](5.4.Processing Data directly on Beluga)
 
 #### 6. [NeuroHub and Machine Learning](6.0.NeuroHub-and-Machine-Learning)
 
