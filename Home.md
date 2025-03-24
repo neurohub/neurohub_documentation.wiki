@@ -30,7 +30,7 @@ If you have questions regarding this documentation, please contact support@neuro
   1. [Analyses of structural data](3.1.Example-1-(Analyses-of-structural-data))
   2. [[Cellranger Count]]
   3. [scRNAbox](https://github.com/aces/cbrain/wiki/scRNAbox)
-  4. [[BraTSPipeline]] 
+  4. [BraTSPipeline](https://github.com/aces/cbrain/wiki/BraTSPipeline) 
 
 #### 4. [Supplementary Information](4.0.Supplementary-Information)
 
