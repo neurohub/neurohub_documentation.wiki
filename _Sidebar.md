@@ -21,7 +21,7 @@
   1. [Analyses of structural data](3.1.Example-1-(Analyses-of-structural-data))
   2. [[Cellranger Count]]
   3. [[scrNAbox]]
-  4. [[BraTSPipeline]] 
+  4. [BraTSPipeline](https://github.com/aces/cbrain/wiki/BraTSPipeline) 
 
 #### 4. [Supplementary Information](4.0.Supplementary-Information)
 
