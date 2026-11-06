@@ -5,7 +5,7 @@
 The aim of this documentation is to provide a step by step instructions in order to access and use [NeuroHub](https://neurohub.ca/), including the upload and analysis of MRI data. 
 It is roughly divided into four parts: [Getting Started](1.0.Getting-started), How to [access NeuroHub](2.2.Access-NeuroHub), [Examples](3.0.Examples) and [Supplementary Information](4.0.Supplementary-Information). 
 Once successfully registered, you can access the portal [here](https://portal.neurohub.ca).
-If you have questions regarding this documentation, please contact support@neurohub.ca.
+If you have questions regarding this documentation, please contact neurohub-support@mcin.ca.
 
 
 ## Table of Contents
